@@ -6,9 +6,10 @@ type Row = { account: AccountSnapshot; position: Position; threshold: number };
 
 export default function Cascade({ accounts }: { accounts: AccountSnapshot[] }) {
   const markets = useMemo(() => {
-    const set = new Set<string>();
-    for (const a of accounts) for (const p of a.positions) set.add(p.market);
-    return [...set].sort();
+    const oi = new Map<string, number>();
+    for (const a of accounts)
+      for (const p of a.positions) oi.set(p.market, (oi.get(p.market) ?? 0) + Math.abs(p.notionalUsd));
+    return [...oi.entries()].sort((a, b) => b[1] - a[1]).map(([m]) => m);
   }, [accounts]);
   const [market, setMarket] = useState(markets[0] ?? "SOL-PERP");
 
@@ -39,14 +40,25 @@ export default function Cascade({ accounts }: { accounts: AccountSnapshot[] }) {
   const maxInc = Math.max(1, ...buckets);
   const total = rows.reduce((s, r) => s + Math.abs(r.position.notionalUsd), 0);
   const first = [...rows].sort((a, b) => Math.abs(a.threshold) - Math.abs(b.threshold)).slice(0, 10);
+  const keeper = useMemo(() => {
+    const all: Row[] = [];
+    for (const account of accounts) {
+      for (const position of account.positions) {
+        const t = liqThreshold(position);
+        if (t == null) continue;
+        all.push({ account, position, threshold: t });
+      }
+    }
+    return all.sort((a, b) => Math.abs(a.threshold) - Math.abs(b.threshold)).slice(0, 12);
+  }, [accounts]);
 
   const cumulativeAt = (pct: number) => {
     let sum = 0;
     for (const r of rows) {
       const t = Math.round(r.threshold * 100);
       const isDown = r.position.baseUi >= 0;
-      if (isDown && t >= MIN && t <= pct) sum += Math.abs(r.position.notionalUsd);
-      if (!isDown && t <= MAX && t >= pct) sum += Math.abs(r.position.notionalUsd);
+      if (isDown && t >= MIN && t >= pct) sum += Math.abs(r.position.notionalUsd);
+      if (!isDown && t <= MAX && t <= pct) sum += Math.abs(r.position.notionalUsd);
     }
     return sum;
   };
@@ -89,7 +101,12 @@ export default function Cascade({ accounts }: { accounts: AccountSnapshot[] }) {
         {[-60, -40, -20, 0, 20, 30].map((tick) => (
           <g key={tick}>
             <line x1={x(tick)} x2={x(tick)} y1={0} y2={H} stroke="rgba(140,160,190,0.10)" />
-            <text x={x(tick)} y={H + 18} textAnchor="middle" className="axis">
+            <text
+              x={Math.min(W - 26, Math.max(26, x(tick)))}
+              y={H + 18}
+              textAnchor="middle"
+              className="axis"
+            >
               {fmtPct(tick, 0)}
             </text>
           </g>
@@ -115,7 +132,37 @@ export default function Cascade({ accounts }: { accounts: AccountSnapshot[] }) {
         </text>
       </svg>
 
-      <div className="panel-sub">First to die</div>
+      <div className="panel-sub">Keeper radar <span className="hint">closest liquidations across all tracked markets</span></div>
+      <table>
+        <thead>
+          <tr>
+            <th>Market</th>
+            <th>Account</th>
+            <th>Side</th>
+            <th>Notional</th>
+            <th>Liq. price</th>
+            <th>Death shock</th>
+          </tr>
+        </thead>
+        <tbody>
+          {keeper.map((r) => (
+            <tr key={`k-${r.account.address}-${r.position.market}-${r.position.entryPrice}`}>
+              <td className="mono">{r.position.market}</td>
+              <td className="mono">{r.account.owner.slice(0, 4)}…{r.account.owner.slice(-4)}</td>
+              <td>
+                <span className={r.position.baseUi >= 0 ? "side long" : "side short"}>
+                  {r.position.baseUi >= 0 ? "LONG" : "SHORT"}
+                </span>
+              </td>
+              <td className="mono">{fmtUsd(Math.abs(r.position.notionalUsd))}</td>
+              <td className="mono">{r.position.liqPrice?.toFixed(2)}</td>
+              <td className="mono neg">{fmtPct(r.threshold * 100, 1)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
+      <div className="panel-sub">First to die in {market}</div>
       <table>
         <thead>
           <tr>

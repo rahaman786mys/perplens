@@ -4,6 +4,16 @@
 
 Built for the Solana Foundation *Perps and Prediction Markets* hackathon (Dec 2026).
 
+## Demo
+
+▶ **[Watch the 40-second demo (mp4)](docs/demo.mp4)** · **Live demo:** https://rahaman786mys.github.io/perplens/
+
+![PerpLens demo preview](docs/preview.gif)
+
+![PerpLens dashboard](docs/screenshot-xray.png)
+
+![Cascade simulator](docs/screenshot-cascade.png)
+
 ## What it does
 
 - **Fragility board** — every tracked perp account ranked by distance to its first liquidation. Smallest shock to death at the top.

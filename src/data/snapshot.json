@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-06T22:11:17.500Z",
- "slot": 478345459,
+ "generatedAt": "2026-12-06T22:53:57.242Z",
+ "slot": 478357472,
  "source": "jupiter-perps (public API) + helius trader discovery",
  "accounts": [
   {
    "address": "Hrnijd1zDttuDZwGwd9fqH9dKtNibSmfoUdc9eXFTZ7z",
    "owner": "Hrnijd1zDttuDZwGwd9fqH9dKtNibSmfoUdc9eXFTZ7z",
-   "equityUsd": 30249.69445253,
-   "healthMaintUsd": 23569.325508592075,
-   "healthInitUsd": 23569.325508592075,
-   "liabilitiesUsd": 577601.22979847,
+   "equityUsd": 30249.68647701,
+   "healthMaintUsd": 15755.752865677237,
+   "healthInitUsd": 15755.752865677237,
+   "liabilitiesUsd": 577601.23777399,
    "assetsUsd": 30249.700394,
-   "leverage": 20.09444839864031,
+   "leverage": 20.094453696667948,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 9903.077944786575,
+     "baseUi": 10035.511379412252,
      "notionalUsd": 607850.924251,
      "entryPrice": 61.91,
-     "oraclePrice": 61.38,
-     "pnlUsd": -0.00594147,
+     "oraclePrice": 60.57,
+     "pnlUsd": -0.01391699,
      "liqPrice": 59,
      "maintWeightPct": 100,
      "collateralUsd": 30249.700394
@@ -31,99 +31,148 @@
   {
    "address": "CMauCHdKEaskdsRkFn3wku4bj2JQQbLmtWJetSvBnwZQ",
    "owner": "CMauCHdKEaskdsRkFn3wku4bj2JQQbLmtWJetSvBnwZQ",
-   "equityUsd": 2204.7144991200003,
-   "healthMaintUsd": 3595.403395519038,
-   "healthInitUsd": 3595.403395519038,
-   "liabilitiesUsd": 457557.49470288,
-   "assetsUsd": 2204.712425,
-   "leverage": 208.53593940871326,
+   "equityUsd": 2225.01162705,
+   "healthMaintUsd": 9818.491365668822,
+   "healthInitUsd": 9818.491365668822,
+   "liabilitiesUsd": 462389.06807495,
+   "assetsUsd": 2225.003456,
+   "leverage": 208.81422553193667,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -7490.423740664712,
-     "notionalUsd": -459762.209202,
+     "baseUi": -7670.69637942876,
+     "notionalUsd": -464614.079702,
      "entryPrice": 61.73,
-     "oraclePrice": 61.38,
-     "pnlUsd": 0.00207412,
-     "liqPrice": 61.86,
+     "oraclePrice": 60.57,
+     "pnlUsd": 0.008171050000000001,
+     "liqPrice": 61.85,
      "maintWeightPct": 100,
-     "collateralUsd": 2204.712425
+     "collateralUsd": 2225.003456
     }
    ],
    "spot": []
   },
   {
-   "address": "52FpYRQUikUR5pcqU4n1dLojGUmagsxGQknuVwKZYgyb",
-   "owner": "52FpYRQUikUR5pcqU4n1dLojGUmagsxGQknuVwKZYgyb",
-   "equityUsd": 1910.3836658100001,
-   "healthMaintUsd": 1487.9514232879785,
-   "healthInitUsd": 1487.9514232879785,
-   "liabilitiesUsd": 121995.85989918999,
-   "assetsUsd": 1910.383904,
-   "leverage": 64.85935039256312,
+   "address": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "owner": "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg",
+   "equityUsd": 3652.8853659,
+   "healthMaintUsd": 2050.107991084985,
+   "healthInitUsd": 2050.107991084985,
+   "liabilitiesUsd": 268432.0991031,
+   "assetsUsd": 3652.886567,
+   "leverage": 74.48495017361805,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 86.25805352394079,
-     "notionalUsd": 123906.243565,
-     "entryPrice": 1437.49,
-     "oraclePrice": 1436.46,
-     "pnlUsd": -0.00023819,
-     "liqPrice": 1419.21,
+     "baseUi": 4456.756502358723,
+     "notionalUsd": 272084.984469,
+     "entryPrice": 61.25,
+     "oraclePrice": 61.05,
+     "pnlUsd": -0.0012010999999999999,
+     "liqPrice": 60.59,
      "maintWeightPct": 100,
-     "collateralUsd": 1910.383904
+     "collateralUsd": 3652.886567
     }
    ],
    "spot": []
   },
   {
-   "address": "GvS1jDZCb87UrmddjxwiGkT2UJS9mjxoUbS1aW72JebF",
-   "owner": "GvS1jDZCb87UrmddjxwiGkT2UJS9mjxoUbS1aW72JebF",
-   "equityUsd": 2286.31338776,
-   "healthMaintUsd": 2131.3255072607258,
-   "healthInitUsd": 2131.3255072607258,
-   "liabilitiesUsd": 55551.825267240005,
-   "assetsUsd": 2286.313455,
-   "leverage": 25.297554991648163,
+   "address": "4t8iz8388KtP4RzS6CeR6CydqvAKpzC5Kd4A3quhtenN",
+   "owner": "4t8iz8388KtP4RzS6CeR6CydqvAKpzC5Kd4A3quhtenN",
+   "equityUsd": 4825.47438482,
+   "healthMaintUsd": 7072.127318713048,
+   "healthInitUsd": 7072.127318713048,
+   "liabilitiesUsd": 243349.29232818,
+   "assetsUsd": 4825.471863,
+   "leverage": 51.43012829862062,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -943.0643837436818,
-     "notionalUsd": -57838.138655,
-     "entryPrice": 61.33,
-     "oraclePrice": 61.33,
-     "pnlUsd": -0.00006724,
-     "liqPrice": 63.59,
+     "baseUi": -4064.4409877661315,
+     "notionalUsd": -248174.766713,
+     "entryPrice": 61.76,
+     "oraclePrice": 61.06,
+     "pnlUsd": 0.00252182,
+     "liqPrice": 62.8,
      "maintWeightPct": 100,
-     "collateralUsd": 2286.313455
+     "collateralUsd": 4825.471863
     }
    ],
    "spot": []
   },
   {
-   "address": "3RMzZL2oEcUDtv5igCXUQhCpYU2dEJtQZSWMpor3ptLD",
-   "owner": "3RMzZL2oEcUDtv5igCXUQhCpYU2dEJtQZSWMpor3ptLD",
-   "equityUsd": 1315.8413438,
-   "healthMaintUsd": 1301.5577746891731,
-   "healthInitUsd": 1301.5577746891731,
-   "liabilitiesUsd": 54889.4563632,
-   "assetsUsd": 1315.841279,
-   "leverage": 42.714342402926405,
+   "address": "EPo5r7774Vh1qSti1brpveUHuVY4BE5fTSdGTBc35aEr",
+   "owner": "EPo5r7774Vh1qSti1brpveUHuVY4BE5fTSdGTBc35aEr",
+   "equityUsd": 4392.88913764,
+   "healthMaintUsd": 5696.123822397351,
+   "healthInitUsd": 5696.123822397351,
+   "liabilitiesUsd": 134583.40046036,
+   "assetsUsd": 4392.887545,
+   "leverage": 31.636648511613135,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -916.5899821754729,
-     "notionalUsd": -56205.297707,
-     "entryPrice": 61.46,
-     "oraclePrice": 61.32,
-     "pnlUsd": 0.0000648,
-     "liqPrice": 62.74,
+     "baseUi": 1603.0460001320569,
+     "notionalUsd": 97112.526688,
+     "entryPrice": 58.92,
+     "oraclePrice": 60.58,
+     "pnlUsd": 0.00259384,
+     "liqPrice": 57.92,
      "maintWeightPct": 100,
-     "collateralUsd": 1315.841279
+     "collateralUsd": 1929.350821
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.9160598897457123,
+     "notionalUsd": 41863.76291,
+     "entryPrice": 46760.52,
+     "oraclePrice": 45699.81,
+     "pnlUsd": -0.0010012,
+     "liqPrice": 44136.57,
+     "maintWeightPct": 100,
+     "collateralUsd": 2463.536724
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "4SSxXsKNjpsWDSTiRHdxcvARH3BCJ7cmBE1j87RjX7at",
+   "owner": "4SSxXsKNjpsWDSTiRHdxcvARH3BCJ7cmBE1j87RjX7at",
+   "equityUsd": 45995.97273668,
+   "healthMaintUsd": 31873.91587650388,
+   "healthInitUsd": 31873.91587650388,
+   "liabilitiesUsd": 87030.64036532,
+   "assetsUsd": 45995.992019,
+   "leverage": 2.892136097730931,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 2.2590968734463948,
+     "notionalUsd": 103241.088572,
+     "entryPrice": 56081.66,
+     "oraclePrice": 45700.16,
+     "pnlUsd": -0.01928484,
+     "liqPrice": 32892.57,
+     "maintWeightPct": 100,
+     "collateralUsd": 43017.283184
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.651759742854292,
+     "notionalUsd": -29785.52453,
+     "entryPrice": 45759,
+     "oraclePrice": 45700.16,
+     "pnlUsd": 2.52e-06,
+     "liqPrice": 50211.53,
+     "maintWeightPct": 100,
+     "collateralUsd": 2978.708835
     }
    ],
    "spot": []
@@ -131,135 +180,435 @@
   {
    "address": "DnJJh9tT9GsS9kwWA7icUeYfuvj8MruymDdpitUBS5GL",
    "owner": "DnJJh9tT9GsS9kwWA7icUeYfuvj8MruymDdpitUBS5GL",
-   "equityUsd": 1718.19753931,
-   "healthMaintUsd": 1983.837993708996,
-   "healthInitUsd": 1983.837993708996,
-   "liabilitiesUsd": 48775.00683169,
-   "assetsUsd": 1718.197217,
-   "leverage": 29.387310373682205,
+   "equityUsd": 2343.68008866,
+   "healthMaintUsd": 1648.1070488704765,
+   "healthInitUsd": 1648.1070488704765,
+   "liabilitiesUsd": 114691.63851134,
+   "assetsUsd": 2343.680614,
+   "leverage": 49.9365588188766,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "ETH-PERP",
      "marketIndex": null,
-     "baseUi": -823.1692919954352,
-     "notionalUsd": -50493.204371,
-     "entryPrice": 61.81,
-     "oraclePrice": 61.34,
-     "pnlUsd": 0.00032231,
-     "liqPrice": 63.75,
+     "baseUi": 82.15887581607582,
+     "notionalUsd": 117035.3186,
+     "entryPrice": 1429.2,
+     "oraclePrice": 1424.5,
+     "pnlUsd": -0.00052534,
+     "liqPrice": 1404.44,
      "maintWeightPct": 100,
-     "collateralUsd": 1718.197217
+     "collateralUsd": 2343.680614
     }
    ],
    "spot": []
   },
   {
-   "address": "FJ22FpqxexW3edByH2odRbhvLk8BCsHLnDmsKGhMctcM",
-   "owner": "FJ22FpqxexW3edByH2odRbhvLk8BCsHLnDmsKGhMctcM",
-   "equityUsd": 285.60253786,
-   "healthMaintUsd": 139.49947319437427,
-   "healthInitUsd": 139.49947319437427,
-   "liabilitiesUsd": 48991.98148914,
-   "assetsUsd": 285.60261,
-   "leverage": 172.53902712571647,
+   "address": "52FpYRQUikUR5pcqU4n1dLojGUmagsxGQknuVwKZYgyb",
+   "owner": "52FpYRQUikUR5pcqU4n1dLojGUmagsxGQknuVwKZYgyb",
+   "equityUsd": 1923.20761393,
+   "healthMaintUsd": 1063.89108682732,
+   "healthInitUsd": 1063.89108682732,
+   "liabilitiesUsd": 103690.40972607,
+   "assetsUsd": 1923.208321,
+   "leverage": 54.91534901121916,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "ETH-PERP",
      "marketIndex": null,
-     "baseUi": 150.8953380626223,
-     "notionalUsd": 9252.90213,
-     "entryPrice": 61.33,
-     "oraclePrice": 61.32,
-     "pnlUsd": -0.00001306,
-     "liqPrice": 61.06,
+     "baseUi": 74.13875169528409,
+     "notionalUsd": 105613.61734,
+     "entryPrice": 1432.4,
+     "oraclePrice": 1424.54,
+     "pnlUsd": -0.0007070700000000001,
+     "liqPrice": 1410.19,
      "maintWeightPct": 100,
-     "collateralUsd": 66.22136
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 20.980178374292958,
-     "notionalUsd": 30118.304867,
-     "entryPrice": 1435.23,
-     "oraclePrice": 1435.56,
-     "pnlUsd": -0.00002917,
-     "liqPrice": 1431.82,
-     "maintWeightPct": 100,
-     "collateralUsd": 152.852774
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.21419550184943617,
-     "notionalUsd": 9906.37703,
-     "entryPrice": 46333.48,
-     "oraclePrice": 46249.23,
-     "pnlUsd": -0.00002991,
-     "liqPrice": 46147.45,
-     "maintWeightPct": 100,
-     "collateralUsd": 66.528476
+     "collateralUsd": 1923.208321
     }
    ],
    "spot": []
   },
   {
-   "address": "CHvWpTWTZXUMvWfX7jmy8vhHbAqn6YvLc8wBxXYi4KiW",
-   "owner": "CHvWpTWTZXUMvWfX7jmy8vhHbAqn6YvLc8wBxXYi4KiW",
-   "equityUsd": 2527.08839655,
-   "healthMaintUsd": 3395.8870746306434,
-   "healthInitUsd": 3395.8870746306434,
-   "liabilitiesUsd": 38899.043672449996,
-   "assetsUsd": 2527.087378,
-   "leverage": 16.39283062893853,
+   "address": "hmrMmA2tRn3LvzJVRWp61MMBhEppATWnQnD7HyqxJvo",
+   "owner": "hmrMmA2tRn3LvzJVRWp61MMBhEppATWnQnD7HyqxJvo",
+   "equityUsd": 373.43390706,
+   "healthMaintUsd": 606.4559563965943,
+   "healthInitUsd": 606.4559563965943,
+   "liabilitiesUsd": 91756.74107594001,
+   "assetsUsd": 373.433539,
+   "leverage": 246.71079203366864,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": 28.83001167018115,
-     "notionalUsd": 41426.132069,
-     "entryPrice": 1400.78,
-     "oraclePrice": 1436.91,
-     "pnlUsd": 0.00101855,
-     "liqPrice": 1319.12,
+     "baseUi": -2.0138002868889457,
+     "notionalUsd": -92130.174983,
+     "entryPrice": 45988.32,
+     "oraclePrice": 45749.41,
+     "pnlUsd": 0.00036806,
+     "liqPrice": 46050.56,
      "maintWeightPct": 100,
-     "collateralUsd": 2527.087378
+     "collateralUsd": 373.433539
     }
    ],
    "spot": []
   },
   {
-   "address": "EWusmjqZkhq4RmqCQ3Ub89ZfgcQmnyiVj7yrbaxYNn3u",
-   "owner": "EWusmjqZkhq4RmqCQ3Ub89ZfgcQmnyiVj7yrbaxYNn3u",
-   "equityUsd": 373.6107334,
-   "healthMaintUsd": 360.7605333500006,
-   "healthInitUsd": 360.7605333500006,
-   "liabilitiesUsd": 38799.723779600004,
-   "assetsUsd": 373.61069,
-   "leverage": 104.85066677958562,
+   "address": "Ak9hCpdqqZHZr79Hf9VZVPSTJBs1MK6qhW5fznCTiPMo",
+   "owner": "Ak9hCpdqqZHZr79Hf9VZVPSTJBs1MK6qhW5fznCTiPMo",
+   "equityUsd": 513.90402188,
+   "healthMaintUsd": 1324.1586092791622,
+   "healthInitUsd": 1324.1586092791622,
+   "liabilitiesUsd": 83680.51421812,
+   "assetsUsd": 513.903104,
+   "leverage": 163.83296229516563,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -492.67890122329146,
-     "notionalUsd": -30206.143434,
-     "entryPrice": 61.33,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.000025260000000000002,
-     "liqPrice": 61.69,
+     "baseUi": -1379.3318846657928,
+     "notionalUsd": -84194.41824,
+     "entryPrice": 61.79,
+     "oraclePrice": 61.04,
+     "pnlUsd": 0.00091788,
+     "liqPrice": 62,
      "maintWeightPct": 100,
-     "collateralUsd": 256.814805
+     "collateralUsd": 513.903104
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "9ji75KyF2NtdGULESCjehfPnQwWW1SFJGYDhG8kfJq7f",
+   "owner": "9ji75KyF2NtdGULESCjehfPnQwWW1SFJGYDhG8kfJq7f",
+   "equityUsd": 30304.288774340002,
+   "healthMaintUsd": 77442.98966338312,
+   "healthInitUsd": 77442.98966338312,
+   "liabilitiesUsd": 50316.893380659996,
+   "assetsUsd": 30304.266229,
+   "leverage": 2.660388526368108,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -1.7641531643021335,
+     "notionalUsd": -80621.182155,
+     "entryPrice": 67119.41,
+     "oraclePrice": 45699.65,
+     "pnlUsd": 0.02254534,
+     "liqPrice": 89597.76,
+     "maintWeightPct": 100,
+     "collateralUsd": 30304.266229
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "8tYC1aVQC9HjGpmiaKNc2kPZKsKEem1YC5ySyBdkC5sz",
+   "owner": "8tYC1aVQC9HjGpmiaKNc2kPZKsKEem1YC5ySyBdkC5sz",
+   "equityUsd": 1421.6906632,
+   "healthMaintUsd": 1533.649844452199,
+   "healthInitUsd": 1533.649844452199,
+   "liabilitiesUsd": 74382.6302318,
+   "assetsUsd": 1421.690444,
+   "leverage": 53.319841550043314,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -317.0887513513514,
+     "notionalUsd": -19358.26827,
+     "entryPrice": 61.1,
+     "oraclePrice": 61.05,
+     "pnlUsd": -7.879999999999999e-06,
+     "liqPrice": 62.47,
+     "maintWeightPct": 100,
+     "collateralUsd": 486.368316
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -0.19388496099248306,
-     "notionalUsd": -8967.191079,
-     "entryPrice": 46663.49,
-     "oraclePrice": 46250.06,
-     "pnlUsd": 0.00006866,
-     "liqPrice": 47145.14,
+     "baseUi": -1.233823974777956,
+     "notionalUsd": -56446.052625,
+     "entryPrice": 45989.07,
+     "oraclePrice": 45748.87,
+     "pnlUsd": 0.00022708,
+     "liqPrice": 46626.94,
      "maintWeightPct": 100,
-     "collateralUsd": 116.795885
+     "collateralUsd": 935.322128
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "ENp3Utpg9D5kCY2GHHc3qaPrpv34DrjK6Nf2CaG5vW4L",
+   "owner": "ENp3Utpg9D5kCY2GHHc3qaPrpv34DrjK6Nf2CaG5vW4L",
+   "equityUsd": 3652.9645913,
+   "healthMaintUsd": 2110.548254581476,
+   "healthInitUsd": 2110.548254581476,
+   "liabilitiesUsd": 69396.12556870001,
+   "assetsUsd": 3652.966063,
+   "leverage": 19.99720729129861,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 1206.027574046558,
+     "notionalUsd": 73049.09016,
+     "entryPrice": 61.74,
+     "oraclePrice": 60.57,
+     "pnlUsd": -0.0014717,
+     "liqPrice": 58.82,
+     "maintWeightPct": 100,
+     "collateralUsd": 3652.966063
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "GJ2guy4VEXTLPBvjdFVesEh3czrSLsPVqzX7azhpaceM",
+   "owner": "GJ2guy4VEXTLPBvjdFVesEh3czrSLsPVqzX7azhpaceM",
+   "equityUsd": 4846.87501404,
+   "healthMaintUsd": 1602.54643828321,
+   "healthInitUsd": 1602.54643828321,
+   "liabilitiesUsd": 65599.84655396001,
+   "assetsUsd": 4846.878143,
+   "leverage": 14.534462176956525,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -553.8308268140869,
+     "notionalUsd": -33811.371977,
+     "entryPrice": 58.32,
+     "oraclePrice": 61.05,
+     "pnlUsd": -0.00162218,
+     "liqPrice": 62.6,
+     "maintWeightPct": 100,
+     "collateralUsd": 2568.420057
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 600.0876263882064,
+     "notionalUsd": 36635.349591,
+     "entryPrice": 63.59,
+     "oraclePrice": 61.05,
+     "pnlUsd": -0.0015067799999999999,
+     "liqPrice": 59.81,
+     "maintWeightPct": 100,
+     "collateralUsd": 2278.458086
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "v92vNyjL9thcMvyAbXmAS23cNfAVLa2YZXf6yT8r1oL",
+   "owner": "v92vNyjL9thcMvyAbXmAS23cNfAVLa2YZXf6yT8r1oL",
+   "equityUsd": 3669.2463773100003,
+   "healthMaintUsd": 3277.9954642883054,
+   "healthInitUsd": 3277.9954642883054,
+   "liabilitiesUsd": 55766.50371769,
+   "assetsUsd": 3669.246665,
+   "leverage": 16.19835355361816,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -981.4357677509907,
+     "notionalUsd": -59435.750095,
+     "entryPrice": 60.34,
+     "oraclePrice": 60.56,
+     "pnlUsd": -0.00028769,
+     "liqPrice": 63.9,
+     "maintWeightPct": 100,
+     "collateralUsd": 3669.246665
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7WK83jh7EZbyUf75s4YCffSANGJZ1d4H942ioERJSHKQ",
+   "owner": "7WK83jh7EZbyUf75s4YCffSANGJZ1d4H942ioERJSHKQ",
+   "equityUsd": 553.87943925,
+   "healthMaintUsd": 1452.7162116136574,
+   "healthInitUsd": 1452.7162116136574,
+   "liabilitiesUsd": 51359.17569575,
+   "assetsUsd": 553.878421,
+   "leverage": 93.7262722828179,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -32.00812036319476,
+     "notionalUsd": -45598.128107,
+     "entryPrice": 1440.45,
+     "oraclePrice": 1424.58,
+     "pnlUsd": 0.00044767,
+     "liqPrice": 1452.48,
+     "maintWeightPct": 100,
+     "collateralUsd": 504.03258
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 4.432834258518301,
+     "notionalUsd": 6314.927028,
+     "entryPrice": 1305.09,
+     "oraclePrice": 1424.58,
+     "pnlUsd": 0.00057058,
+     "liqPrice": 1298.32,
+     "maintWeightPct": 100,
+     "collateralUsd": 49.845841
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "8Tpcd7K3b1zkgCD4EJTK8pcijVEx6NJ7C9wV6oyQRpNP",
+   "owner": "8Tpcd7K3b1zkgCD4EJTK8pcijVEx6NJ7C9wV6oyQRpNP",
+   "equityUsd": 9953.35726309,
+   "healthMaintUsd": 8946.130336067185,
+   "healthInitUsd": 8946.130336067185,
+   "liabilitiesUsd": 39813.08679191,
+   "assetsUsd": 9953.358388,
+   "leverage": 4.999965613567267,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 821.4995717233411,
+     "notionalUsd": 49766.444055,
+     "entryPrice": 61.9,
+     "oraclePrice": 60.58,
+     "pnlUsd": -0.00112491,
+     "liqPrice": 49.69,
+     "maintWeightPct": 100,
+     "collateralUsd": 9953.358388
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "CDhnfnqmnQe6775XoPcVMKPdRBaYPGppPW4jGVpepk4r",
+   "owner": "CDhnfnqmnQe6775XoPcVMKPdRBaYPGppPW4jGVpepk4r",
+   "equityUsd": 1252.36583385,
+   "healthMaintUsd": 1994.7599839515058,
+   "healthInitUsd": 1994.7599839515058,
+   "liabilitiesUsd": 44303.18114815,
+   "assetsUsd": 1252.364983,
+   "leverage": 36.37559070256171,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 31.977556651995986,
+     "notionalUsd": 45555.546982,
+     "entryPrice": 1396.6,
+     "oraclePrice": 1424.61,
+     "pnlUsd": 0.00085085,
+     "liqPrice": 1362.23,
+     "maintWeightPct": 100,
+     "collateralUsd": 1252.364983
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "3RMzZL2oEcUDtv5igCXUQhCpYU2dEJtQZSWMpor3ptLD",
+   "owner": "3RMzZL2oEcUDtv5igCXUQhCpYU2dEJtQZSWMpor3ptLD",
+   "equityUsd": 872.44948128,
+   "healthMaintUsd": 1096.9598018821187,
+   "healthInitUsd": 1096.9598018821187,
+   "liabilitiesUsd": 41179.990518720006,
+   "assetsUsd": 872.4492,
+   "leverage": 48.20042982695509,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -694.2783556215949,
+     "notionalUsd": -42052.44,
+     "entryPrice": 61.05,
+     "oraclePrice": 60.57,
+     "pnlUsd": 0.00028127999999999996,
+     "liqPrice": 62.15,
+     "maintWeightPct": 100,
+     "collateralUsd": 872.4492
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "Ddh2dpxNN81YugCmny3UXGvTpnBxxn9WUxJfSQCuj7c5",
+   "owner": "Ddh2dpxNN81YugCmny3UXGvTpnBxxn9WUxJfSQCuj7c5",
+   "equityUsd": 281.28413551999995,
+   "healthMaintUsd": 400.83162021793066,
+   "healthInitUsd": 400.83162021793066,
+   "liabilitiesUsd": 35955.09084448,
+   "assetsUsd": 281.283962,
+   "leverage": 128.82480881124386,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -598.2561495789995,
+     "notionalUsd": -36236.37498,
+     "entryPrice": 60.93,
+     "oraclePrice": 60.57,
+     "pnlUsd": 0.00017352,
+     "liqPrice": 61.24,
+     "maintWeightPct": 100,
+     "collateralUsd": 281.283962
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "GatQunwWKPsqtLpgMmsPyAAFCiCCSEqoWvXm194svdYL",
+   "owner": "GatQunwWKPsqtLpgMmsPyAAFCiCCSEqoWvXm194svdYL",
+   "equityUsd": 1358.8864422699999,
+   "healthMaintUsd": 1231.4869367812598,
+   "healthInitUsd": 1231.4869367812598,
+   "liabilitiesUsd": 34405.62625373,
+   "assetsUsd": 1358.886515,
+   "leverage": 26.31898559253848,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.7826915830566027,
+     "notionalUsd": -35764.512696,
+     "entryPrice": 45656.21,
+     "oraclePrice": 45694.26,
+     "pnlUsd": -7.273e-05,
+     "liqPrice": 47267.66,
+     "maintWeightPct": 100,
+     "collateralUsd": 1358.886515
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "12CmK6qt8K6inEVQhZqMRQ9kL594bP7pTpbkdjKL23M2",
+   "owner": "12CmK6qt8K6inEVQhZqMRQ9kL594bP7pTpbkdjKL23M2",
+   "equityUsd": 241.28788751,
+   "healthMaintUsd": 879.3366328078587,
+   "healthInitUsd": 879.3366328078587,
+   "liabilitiesUsd": 35510.53306249,
+   "assetsUsd": 241.287216,
+   "leverage": 148.1708067443638,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -590.158813965005,
+     "notionalUsd": -35751.82095,
+     "entryPrice": 61.82,
+     "oraclePrice": 60.58,
+     "pnlUsd": 0.0006715099999999999,
+     "liqPrice": 62.07,
+     "maintWeightPct": 100,
+     "collateralUsd": 241.287216
     }
    ],
    "spot": []
@@ -267,48 +616,48 @@
   {
    "address": "DWLhBu4xwz26fdU68UaY3KQU8aSN9pDmmw3nKsEnFeTX",
    "owner": "DWLhBu4xwz26fdU68UaY3KQU8aSN9pDmmw3nKsEnFeTX",
-   "equityUsd": 2884.6324954700003,
-   "healthMaintUsd": 2921.170119046752,
-   "healthInitUsd": 2921.170119046752,
-   "liabilitiesUsd": 28575.985019530002,
-   "assetsUsd": 2884.632422,
-   "leverage": 10.90628271171647,
+   "equityUsd": 2884.6328476999997,
+   "healthMaintUsd": 3311.7536638761967,
+   "healthInitUsd": 3311.7536638761967,
+   "liabilitiesUsd": 28575.984667300003,
+   "assetsUsd": 2884.6324219999997,
+   "leverage": 10.906281379997614,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -0.39163694347178457,
+     "baseUi": -0.3964325730815012,
      "notionalUsd": -18117.920028,
      "entryPrice": 46341.04,
-     "oraclePrice": 46262.03,
-     "pnlUsd": 0.00000913,
-     "liqPrice": 50463.44,
+     "oraclePrice": 45702.4,
+     "pnlUsd": 0.00022784999999999998,
+     "liqPrice": 50463.24,
      "maintWeightPct": 100,
      "collateralUsd": 1660.666941
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -4.646000803025449,
-     "notionalUsd": -6670.820873,
-     "entryPrice": 1442.39,
-     "oraclePrice": 1435.82,
-     "pnlUsd": 0.00002239,
-     "liqPrice": 1570.81,
-     "maintWeightPct": 100,
-     "collateralUsd": 611.927484
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -108.82199664002609,
+     "baseUi": -110.16969309775429,
      "notionalUsd": -6671.876614,
      "entryPrice": 61.77,
-     "oraclePrice": 61.31,
-     "pnlUsd": 0.00004195,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00012311,
      "liqPrice": 67.27,
      "maintWeightPct": 100,
      "collateralUsd": 612.037997
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -4.682953810135557,
+     "notionalUsd": -6670.820873,
+     "entryPrice": 1442.39,
+     "oraclePrice": 1424.49,
+     "pnlUsd": 7.473999999999999e-05,
+     "liqPrice": 1570.8,
+     "maintWeightPct": 100,
+     "collateralUsd": 611.927484
     }
    ],
    "spot": []
@@ -316,21 +665,21 @@
   {
    "address": "96P2j47LxqPPEjbQCs9vHEqeijCmhkaSSZnyKcXqcvX7",
    "owner": "96P2j47LxqPPEjbQCs9vHEqeijCmhkaSSZnyKcXqcvX7",
-   "equityUsd": 3476.90637532,
-   "healthMaintUsd": 2928.061260421464,
-   "healthInitUsd": 2928.061260421464,
-   "liabilitiesUsd": 27315.449692680002,
+   "equityUsd": 3476.9067528699998,
+   "healthMaintUsd": 3340.0326789955425,
+   "healthInitUsd": 3340.0326789955425,
+   "liabilitiesUsd": 27315.44931513,
    "assetsUsd": 3476.906838,
-   "leverage": 8.856251145147963,
+   "leverage": 8.856250183466257,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -502.2403534170608,
+     "baseUi": -508.3763590556381,
      "notionalUsd": -30792.356068,
      "entryPrice": 60.48,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.00046268,
+     "oraclePrice": 60.57,
+     "pnlUsd": -8.512999999999999e-05,
      "liqPrice": 67.14,
      "maintWeightPct": 100,
      "collateralUsd": 3476.906838
@@ -339,26 +688,76 @@
    "spot": []
   },
   {
-   "address": "DoGvXLzq7KjfiJT8gwm9XceoecFd331BL3JmdrCagF6y",
-   "owner": "DoGvXLzq7KjfiJT8gwm9XceoecFd331BL3JmdrCagF6y",
-   "equityUsd": 500.50444332999996,
-   "healthMaintUsd": 393.9546823236067,
-   "healthInitUsd": 393.9546823236067,
-   "liabilitiesUsd": 25041.15286767,
-   "assetsUsd": 500.504511,
-   "leverage": 51.03182929019373,
+   "address": "C24tFSBCTi8tkjpME8nDArjPxjVXz2PozApPT9bfKj2F",
+   "owner": "C24tFSBCTi8tkjpME8nDArjPxjVXz2PozApPT9bfKj2F",
+   "equityUsd": 237.27608879,
+   "healthMaintUsd": 801.4023535147746,
+   "healthInitUsd": 801.4023535147746,
+   "liabilitiesUsd": 27990.40431121,
+   "assetsUsd": 237.2755,
+   "leverage": 118.96554997997615,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -0.551734076052277,
-     "notionalUsd": -25541.657311,
-     "entryPrice": 46226.47,
-     "oraclePrice": 46293.42,
-     "pnlUsd": -0.00006767000000000001,
-     "liqPrice": 47007.45,
+     "baseUi": -0.6177511223510349,
+     "notionalUsd": -28227.6804,
+     "entryPrice": 46724.97,
+     "oraclePrice": 45694.26,
+     "pnlUsd": 0.00058879,
+     "liqPrice": 46991.55,
      "maintWeightPct": 100,
-     "collateralUsd": 500.504511
+     "collateralUsd": 237.2755
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "EFe3XZCiztJqikKftCJzUrquFuMakbDhJb8eosBkpc5t",
+   "owner": "EFe3XZCiztJqikKftCJzUrquFuMakbDhJb8eosBkpc5t",
+   "equityUsd": 1989.12718714,
+   "healthMaintUsd": 1940.2093934425636,
+   "healthInitUsd": 1940.2093934425636,
+   "liabilitiesUsd": 26054.732415860002,
+   "assetsUsd": 1989.127192,
+   "leverage": 14.098575387389847,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.6136990015633603,
+     "notionalUsd": 28043.859603,
+     "entryPrice": 45649.54,
+     "oraclePrice": 45696.44,
+     "pnlUsd": -4.86e-06,
+     "liqPrice": 42534.94,
+     "maintWeightPct": 100,
+     "collateralUsd": 1989.127192
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "eqj9L3LUjMw76CdB3AhBdptgXgPssptuJKaJwS4bx2c",
+   "owner": "eqj9L3LUjMw76CdB3AhBdptgXgPssptuJKaJwS4bx2c",
+   "equityUsd": 800.5420429000001,
+   "healthMaintUsd": 998.1098686238814,
+   "healthInitUsd": 998.1098686238814,
+   "liabilitiesUsd": 27051.7396471,
+   "assetsUsd": 800.541813,
+   "leverage": 34.791778816642584,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.608633267856897,
+     "notionalUsd": -27852.28169,
+     "entryPrice": 46198.87,
+     "oraclePrice": 45762.01,
+     "pnlUsd": 0.0002299,
+     "liqPrice": 47401.93,
+     "maintWeightPct": 100,
+     "collateralUsd": 800.541813
     }
    ],
    "spot": []
@@ -366,24 +765,86 @@
   {
    "address": "9dKtunGsSqCXvNgk2axX6yFGetPA96LU4LAddmNagdAV",
    "owner": "9dKtunGsSqCXvNgk2axX6yFGetPA96LU4LAddmNagdAV",
-   "equityUsd": 278.09965017999997,
-   "healthMaintUsd": 103.9377778929805,
-   "healthInitUsd": 103.9377778929805,
-   "liabilitiesUsd": 23354.27140482,
-   "assetsUsd": 278.09979,
-   "leverage": 84.97806825612312,
+   "equityUsd": 259.23085461,
+   "healthMaintUsd": 97.1510050286637,
+   "healthInitUsd": 97.1510050286637,
+   "liabilitiesUsd": 25528.02504539,
+   "assetsUsd": 259.230976,
+   "leverage": 99.47602857227645,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 384.9547329369604,
-     "notionalUsd": 23632.371055,
-     "entryPrice": 61.68,
-     "oraclePrice": 61.39,
-     "pnlUsd": -0.00013982,
-     "liqPrice": 61.12,
+     "baseUi": 422.39567403767404,
+     "notionalUsd": 25787.2559,
+     "entryPrice": 61.27,
+     "oraclePrice": 61.05,
+     "pnlUsd": -0.00012139,
+     "liqPrice": 60.82,
      "maintWeightPct": 100,
-     "collateralUsd": 278.09979
+     "collateralUsd": 259.230976
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "9ocHvM3BTruSCgBx7CqaGR28HpXNANmSjfEyCmqja4dW",
+   "owner": "9ocHvM3BTruSCgBx7CqaGR28HpXNANmSjfEyCmqja4dW",
+   "equityUsd": 228.77833253,
+   "healthMaintUsd": 674.9980778599712,
+   "healthInitUsd": 674.9980778599712,
+   "liabilitiesUsd": 25319.89891447,
+   "assetsUsd": 228.777863,
+   "leverage": 111.67437477344917,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -421.87379866248347,
+     "notionalUsd": -25548.677247,
+     "entryPrice": 61.77,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00046952999999999996,
+     "liqPrice": 62.16,
+     "maintWeightPct": 100,
+     "collateralUsd": 228.777863
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "BZ4LvLqPzX5We5yhN4QaCyuhCQ2mZypfFBSh2jvhS11P",
+   "owner": "BZ4LvLqPzX5We5yhN4QaCyuhCQ2mZypfFBSh2jvhS11P",
+   "equityUsd": 626.5823961799999,
+   "healthMaintUsd": 884.5477245417686,
+   "healthInitUsd": 884.5477245417686,
+   "liabilitiesUsd": 24615.07540482,
+   "assetsUsd": 626.582116,
+   "leverage": 40.284658418250174,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.39344812692461706,
+     "notionalUsd": -18000,
+     "entryPrice": 46647.79,
+     "oraclePrice": 45749.36,
+     "pnlUsd": 0.00032507,
+     "liqPrice": 47749.66,
+     "maintWeightPct": 100,
+     "collateralUsd": 473.781164
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.1582898165351384,
+     "notionalUsd": 7241.657801,
+     "entryPrice": 45979.21,
+     "oraclePrice": 45749.36,
+     "pnlUsd": -4.489e-05,
+     "liqPrice": 45133.19,
+     "maintWeightPct": 100,
+     "collateralUsd": 152.800952
     }
    ],
    "spot": []
@@ -391,48 +852,135 @@
   {
    "address": "9VL7Yaoo2gM214SAfZUKHoUkgeNV85F57B5jZncW57A1",
    "owner": "9VL7Yaoo2gM214SAfZUKHoUkgeNV85F57B5jZncW57A1",
-   "equityUsd": 233.24986705,
-   "healthMaintUsd": 330.643259956968,
-   "healthInitUsd": 330.643259956968,
-   "liabilitiesUsd": 19913.82271795,
-   "assetsUsd": 233.249742,
-   "leverage": 86.37549439923677,
+   "equityUsd": 220.30248384,
+   "healthMaintUsd": 516.6782728217066,
+   "healthInitUsd": 516.6782728217066,
+   "liabilitiesUsd": 24300.083024159998,
+   "assetsUsd": 220.302158,
+   "leverage": 111.30326395143379,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -0.3076922958582441,
-     "notionalUsd": -14230.307145,
-     "entryPrice": 46520.1,
-     "oraclePrice": 46248.5,
-     "pnlUsd": 0.000066,
-     "liqPrice": 47025.75,
+     "baseUi": -73.00202921070013,
+     "notionalUsd": -4421.002889,
+     "entryPrice": 61.59,
+     "oraclePrice": 60.56,
+     "pnlUsd": 6.862e-05,
+     "liqPrice": 61.8,
      "maintWeightPct": 100,
-     "collateralUsd": 193.102386
+     "collateralUsd": 27.195664
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -2.443797719926436,
-     "notionalUsd": -3508.022751,
-     "entryPrice": 1451.71,
-     "oraclePrice": 1435.48,
-     "pnlUsd": 0.00003501,
-     "liqPrice": 1458.77,
+     "baseUi": -0.2925546495069852,
+     "notionalUsd": -13370.473018,
+     "entryPrice": 46354.22,
+     "oraclePrice": 45702.48,
+     "pnlUsd": 0.00017192,
+     "liqPrice": 46731.11,
      "maintWeightPct": 100,
-     "collateralUsd": 26.532869
+     "collateralUsd": 144.836066
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "ETH-PERP",
      "marketIndex": null,
-     "baseUi": -39.28792511825151,
-     "notionalUsd": -2408.742689,
-     "entryPrice": 62,
-     "oraclePrice": 61.31,
-     "pnlUsd": 0.00002404,
-     "liqPrice": 62.19,
+     "baseUi": -4.723699263601264,
+     "notionalUsd": -6728.909601,
+     "entryPrice": 1444.55,
+     "oraclePrice": 1424.5,
+     "pnlUsd": 8.53e-05,
+     "liqPrice": 1451.01,
      "maintWeightPct": 100,
-     "collateralUsd": 13.614487
+     "collateralUsd": 48.270428
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "EWusmjqZkhq4RmqCQ3Ub89ZfgcQmnyiVj7yrbaxYNn3u",
+   "owner": "EWusmjqZkhq4RmqCQ3Ub89ZfgcQmnyiVj7yrbaxYNn3u",
+   "equityUsd": 224.99687031,
+   "healthMaintUsd": 222.22292691281234,
+   "healthInitUsd": 222.22292691281234,
+   "liabilitiesUsd": 22584.86830569,
+   "assetsUsd": 224.996838,
+   "leverage": 101.37858870913466,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -376.649028665786,
+     "notionalUsd": -22809.865176,
+     "entryPrice": 60.72,
+     "oraclePrice": 60.56,
+     "pnlUsd": 3.231e-05,
+     "liqPrice": 61.15,
+     "maintWeightPct": 100,
+     "collateralUsd": 224.996838
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "DoGvXLzq7KjfiJT8gwm9XceoecFd331BL3JmdrCagF6y",
+   "owner": "DoGvXLzq7KjfiJT8gwm9XceoecFd331BL3JmdrCagF6y",
+   "equityUsd": 410.38292026,
+   "healthMaintUsd": 434.8782396453238,
+   "healthInitUsd": 434.8782396453238,
+   "liabilitiesUsd": 20532.35579374,
+   "assetsUsd": 410.382866,
+   "leverage": 51.03218891451825,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.4583213781370337,
+     "notionalUsd": -20942.738714,
+     "entryPrice": 45868.36,
+     "oraclePrice": 45694.44,
+     "pnlUsd": 5.426e-05,
+     "liqPrice": 46643.29,
+     "maintWeightPct": 100,
+     "collateralUsd": 410.382866
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "3oDkPeZ8DucrFBjMagXr42BNjHczSwHibDz4v2vAXVnZ",
+   "owner": "3oDkPeZ8DucrFBjMagXr42BNjHczSwHibDz4v2vAXVnZ",
+   "equityUsd": 834.4748412300002,
+   "healthMaintUsd": 413.1386529836037,
+   "healthInitUsd": 413.1386529836037,
+   "liabilitiesUsd": 18283.19448877,
+   "assetsUsd": 834.475242,
+   "leverage": 22.909821105955594,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.257713869269916,
+     "notionalUsd": 11777.47486,
+     "entryPrice": 46612.88,
+     "oraclePrice": 45699.81,
+     "pnlUsd": -0.00024647,
+     "liqPrice": 44410.02,
+     "maintWeightPct": 100,
+     "collateralUsd": 590.02448
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 5.152640812888281,
+     "notionalUsd": 7340.19447,
+     "entryPrice": 1453.24,
+     "oraclePrice": 1424.55,
+     "pnlUsd": -0.0001543,
+     "liqPrice": 1408.88,
+     "maintWeightPct": 100,
+     "collateralUsd": 244.450762
     }
    ],
    "spot": []
@@ -440,21 +988,21 @@
   {
    "address": "FFVLZzoq5PenVmsNVWe73hZFYsADSL7Lhu3do2dKu7aP",
    "owner": "FFVLZzoq5PenVmsNVWe73hZFYsADSL7Lhu3do2dKu7aP",
-   "equityUsd": 3057.13383242,
-   "healthMaintUsd": 3067.3270999928272,
-   "healthInitUsd": 3067.3270999928272,
-   "liabilitiesUsd": 15278.06802358,
+   "equityUsd": 3057.13406204,
+   "healthMaintUsd": 3339.453046097755,
+   "healthInitUsd": 3339.453046097755,
+   "liabilitiesUsd": 15278.06779396,
    "assetsUsd": 3057.133804,
-   "leverage": 5.997513638938736,
+   "leverage": 5.9975131884681145,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -298.9597563345834,
+     "baseUi": -302.7609289299868,
      "notionalUsd": -18335.201856,
      "entryPrice": 61.5,
-     "oraclePrice": 61.33,
-     "pnlUsd": 0.000028420000000000002,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00025804,
      "liqPrice": 71.59,
      "maintWeightPct": 100,
      "collateralUsd": 3057.133804
@@ -465,21 +1013,21 @@
   {
    "address": "CMeqZzHhrfKkwNXr52THN6YYWxJF3JGzhnuVt7r7fZXY",
    "owner": "CMeqZzHhrfKkwNXr52THN6YYWxJF3JGzhnuVt7r7fZXY",
-   "equityUsd": 1986.53429123,
-   "healthMaintUsd": 1587.5885017826288,
-   "healthInitUsd": 1587.5885017826288,
-   "liabilitiesUsd": 15890.58614077,
+   "equityUsd": 1986.53453124,
+   "healthMaintUsd": 1847.932197891675,
+   "healthInitUsd": 1847.932197891675,
+   "liabilitiesUsd": 15890.58590076,
    "assetsUsd": 1986.534636,
-   "leverage": 8.999150183776111,
+   "leverage": 8.999149096512838,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -291.30064252892294,
+     "baseUi": -295.19683672391017,
      "notionalUsd": -17877.120432,
      "entryPrice": 60.28,
-     "oraclePrice": 61.37,
-     "pnlUsd": -0.00034477,
+     "oraclePrice": 60.56,
+     "pnlUsd": -0.00010476,
      "liqPrice": 66.82,
      "maintWeightPct": 100,
      "collateralUsd": 1986.534636
@@ -490,21 +1038,21 @@
   {
    "address": "FcWUhDM62St2rr2oeuNFd2oeVTZwNeGq3kaSBmKBJCVe",
    "owner": "FcWUhDM62St2rr2oeuNFd2oeVTZwNeGq3kaSBmKBJCVe",
-   "equityUsd": 577.9447363500001,
-   "healthMaintUsd": 560.5675408616861,
-   "healthInitUsd": 560.5675408616861,
-   "liabilitiesUsd": 16867.94152265,
+   "equityUsd": 577.9449501500001,
+   "healthMaintUsd": 783.5668861373839,
+   "healthInitUsd": 783.5668861373839,
+   "liabilitiesUsd": 16867.94130885,
    "assetsUsd": 577.94473,
-   "leverage": 30.18608036674785,
+   "leverage": 30.18606919996807,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -284.5520511988256,
+     "baseUi": -288.0760610799207,
      "notionalUsd": -17445.886259,
      "entryPrice": 61.41,
-     "oraclePrice": 61.31,
-     "pnlUsd": 0.000006349999999999999,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00022015,
      "liqPrice": 63.28,
      "maintWeightPct": 100,
      "collateralUsd": 577.94473
@@ -515,21 +1063,21 @@
   {
    "address": "Gv5CYhQjpBMLARN7PybEUttBPfkqkuS6K47BpLmM3yoa",
    "owner": "Gv5CYhQjpBMLARN7PybEUttBPfkqkuS6K47BpLmM3yoa",
-   "equityUsd": 1682.1854015000001,
-   "healthMaintUsd": 1320.2532077567641,
-   "healthInitUsd": 1320.2532077567641,
-   "liabilitiesUsd": 14197.095336499999,
+   "equityUsd": 1682.18560725,
+   "healthMaintUsd": 1541.7795696737107,
+   "healthInitUsd": 1541.7795696737107,
+   "liabilitiesUsd": 14197.09513075,
    "assetsUsd": 1682.185715,
-   "leverage": 9.439673370034296,
+   "leverage": 9.439672215457305,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -258.87317799152265,
+     "baseUi": -262.20740980845443,
      "notionalUsd": -15879.280738,
      "entryPrice": 60.22,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.0003135,
+     "oraclePrice": 60.56,
+     "pnlUsd": -0.00010775,
      "liqPrice": 66.44,
      "maintWeightPct": 100,
      "collateralUsd": 1682.185715
@@ -538,23 +1086,48 @@
    "spot": []
   },
   {
-   "address": "CRdwtKAeGFfWzkZGki9D9Q9Lg9BcDCUKFU9AwFd9RvZh",
-   "owner": "CRdwtKAeGFfWzkZGki9D9Q9Lg9BcDCUKFU9AwFd9RvZh",
-   "equityUsd": 333.50121693,
-   "healthMaintUsd": 411.57724080371634,
-   "healthInitUsd": 411.57724080371634,
-   "liabilitiesUsd": 15250.54072807,
-   "assetsUsd": 333.501117,
-   "leverage": 46.728590943255846,
+   "address": "4u9AHS5pooSciXisbsndATSvTDJJPJ3W7wuCMwaKpgh4",
+   "owner": "4u9AHS5pooSciXisbsndATSvTDJJPJ3W7wuCMwaKpgh4",
+   "equityUsd": 488.96822799999995,
+   "healthMaintUsd": 783.587837540837,
+   "healthInitUsd": 783.587837540837,
+   "liabilitiesUsd": 15149.9367,
+   "assetsUsd": 488.967926,
+   "leverage": 31.983478746598646,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -254.06002518747962,
+     "baseUi": -0.34220648767401457,
+     "notionalUsd": -15638.904928,
+     "entryPrice": 46657.54,
+     "oraclePrice": 45700.2,
+     "pnlUsd": 0.000302,
+     "liqPrice": 47990.01,
+     "maintWeightPct": 100,
+     "collateralUsd": 488.967926
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "CRdwtKAeGFfWzkZGki9D9Q9Lg9BcDCUKFU9AwFd9RvZh",
+   "owner": "CRdwtKAeGFfWzkZGki9D9Q9Lg9BcDCUKFU9AwFd9RvZh",
+   "equityUsd": 333.50141275000004,
+   "healthMaintUsd": 617.5974350726549,
+   "healthInitUsd": 617.5974350726549,
+   "liabilitiesUsd": 15250.540532250001,
+   "assetsUsd": 333.501117,
+   "leverage": 46.72856350591276,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -257.33226461360636,
      "notionalUsd": -15584.041945,
      "entryPrice": 61.81,
-     "oraclePrice": 61.34,
-     "pnlUsd": 0.00009993,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00029575,
      "liqPrice": 62.96,
      "maintWeightPct": 100,
      "collateralUsd": 333.501117
@@ -565,21 +1138,21 @@
   {
    "address": "APLkX3aAJrqA452etcKar2gSSUrqJ3MqR5HhsGbNnp7x",
    "owner": "APLkX3aAJrqA452etcKar2gSSUrqJ3MqR5HhsGbNnp7x",
-   "equityUsd": 289.26881201000003,
-   "healthMaintUsd": 352.94917814385775,
-   "healthInitUsd": 352.94917814385775,
-   "liabilitiesUsd": 14949.684787990001,
+   "equityUsd": 289.26887863,
+   "healthMaintUsd": 421.91729331585793,
+   "healthInitUsd": 421.91729331585793,
+   "liabilitiesUsd": 14949.68472137,
    "assetsUsd": 289.268729,
-   "leverage": 52.680942318362305,
+   "leverage": 52.68093018569047,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -248.5557592562388,
+     "baseUi": -249.6552031454784,
      "notionalUsd": -15238.9536,
      "entryPrice": 61.72,
-     "oraclePrice": 61.31,
-     "pnlUsd": 0.00008301,
+     "oraclePrice": 61.04,
+     "pnlUsd": 0.00014963,
      "liqPrice": 62.73,
      "maintWeightPct": 100,
      "collateralUsd": 289.268729
@@ -588,23 +1161,48 @@
    "spot": []
   },
   {
-   "address": "4A2yNv1FaRbtKCm9iVSjRNusGv54aPNTXHF8oQ9EikM8",
-   "owner": "4A2yNv1FaRbtKCm9iVSjRNusGv54aPNTXHF8oQ9EikM8",
-   "equityUsd": 1489.27505374,
-   "healthMaintUsd": 1553.793545223343,
-   "healthInitUsd": 1553.793545223343,
-   "liabilitiesUsd": 13402.864956259999,
-   "assetsUsd": 1489.274976,
-   "leverage": 9.99959005060988,
+   "address": "nbrJEcC3pQHex4RzcrsTiTvRz3sbVYat8QXeifTivEB",
+   "owner": "nbrJEcC3pQHex4RzcrsTiTvRz3sbVYat8QXeifTivEB",
+   "equityUsd": 2986.09925534,
+   "healthMaintUsd": 2530.7291718734505,
+   "healthInitUsd": 2530.7291718734505,
+   "liabilitiesUsd": 11944.21621966,
+   "assetsUsd": 2986.099772,
+   "leverage": 4.99993945221356,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -242.78024144114767,
+     "baseUi": 246.6597633404923,
+     "notionalUsd": 14930.315475,
+     "entryPrice": 62.62,
+     "oraclePrice": 60.53,
+     "pnlUsd": -0.00051666,
+     "liqPrice": 50.27,
+     "maintWeightPct": 100,
+     "collateralUsd": 2986.099772
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "4A2yNv1FaRbtKCm9iVSjRNusGv54aPNTXHF8oQ9EikM8",
+   "owner": "4A2yNv1FaRbtKCm9iVSjRNusGv54aPNTXHF8oQ9EikM8",
+   "equityUsd": 1489.27524109,
+   "healthMaintUsd": 1765.6136933916755,
+   "healthInitUsd": 1765.6136933916755,
+   "liabilitiesUsd": 13402.86476891,
+   "assetsUsd": 1489.274976,
+   "leverage": 9.999588792666994,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -245.90719963672387,
      "notionalUsd": -14892.14001,
      "entryPrice": 61.73,
-     "oraclePrice": 61.34,
-     "pnlUsd": 0.00007774,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00026509,
      "liqPrice": 67.74,
      "maintWeightPct": 100,
      "collateralUsd": 1489.274976
@@ -613,26 +1211,113 @@
    "spot": []
   },
   {
-   "address": "EGjKYHdApNdALLQtsNsux35SbKfvwSCFY7vMux6tFVKD",
-   "owner": "EGjKYHdApNdALLQtsNsux35SbKfvwSCFY7vMux6tFVKD",
-   "equityUsd": 203.53378643,
-   "healthMaintUsd": 139.39479203979906,
-   "healthInitUsd": 139.39479203979906,
-   "liabilitiesUsd": 14531.45707557,
-   "assetsUsd": 203.533829,
-   "leverage": 72.39579786949872,
+   "address": "FkCeKgTPZt5JazXQ2xXPerzADonfPhgZAJoU7Fxvek1K",
+   "owner": "FkCeKgTPZt5JazXQ2xXPerzADonfPhgZAJoU7Fxvek1K",
+   "equityUsd": 1185.80961372,
+   "healthMaintUsd": 1889.2699886435953,
+   "healthInitUsd": 1889.2699886435953,
+   "liabilitiesUsd": 13515.10957928,
+   "assetsUsd": 1185.808774,
+   "leverage": 12.397368871788606,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 240.33584834447888,
-     "notionalUsd": 14734.990862,
-     "entryPrice": 61.41,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.00004257,
-     "liqPrice": 60.73,
+     "baseUi": 50.07890193196829,
+     "notionalUsd": 3032.778301,
+     "entryPrice": 55.07,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00029888,
+     "liqPrice": 51.18,
      "maintWeightPct": 100,
-     "collateralUsd": 203.533829
+     "collateralUsd": 222.096952
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 8.190698104677935,
+     "notionalUsd": 11668.140892,
+     "entryPrice": 1359.88,
+     "oraclePrice": 1424.56,
+     "pnlUsd": 0.00054084,
+     "liqPrice": 1251.25,
+     "maintWeightPct": 100,
+     "collateralUsd": 963.711822
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7p2VEQnjFDPx1ytwm55AubDdJLHoxuc1hwJtdGWDwfZL",
+   "owner": "7p2VEQnjFDPx1ytwm55AubDdJLHoxuc1hwJtdGWDwfZL",
+   "equityUsd": 489.6472563,
+   "healthMaintUsd": 668.4356581008986,
+   "healthInitUsd": 668.4356581008986,
+   "liabilitiesUsd": 14193.1166337,
+   "assetsUsd": 489.647065,
+   "leverage": 29.98641103587452,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.32132622106146375,
+     "notionalUsd": -14682.76389,
+     "entryPrice": 46354.03,
+     "oraclePrice": 45694.26,
+     "pnlUsd": 0.00019130000000000001,
+     "liqPrice": 47774.5,
+     "maintWeightPct": 100,
+     "collateralUsd": 489.647065
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "kD7RD7uGUgzRp7MV4kHnzmPoupsK1aC3ZT864dW6LEt",
+   "owner": "kD7RD7uGUgzRp7MV4kHnzmPoupsK1aC3ZT864dW6LEt",
+   "equityUsd": 915.6315982,
+   "healthMaintUsd": 599.2575625824188,
+   "healthInitUsd": 599.2575625824188,
+   "liabilitiesUsd": 13092.1173658,
+   "assetsUsd": 915.631906,
+   "leverage": 15.298455177319372,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.30648484732588926,
+     "notionalUsd": 14007.748964,
+     "entryPrice": 46673.21,
+     "oraclePrice": 45704.54,
+     "pnlUsd": -0.0003078,
+     "liqPrice": 43749.28,
+     "maintWeightPct": 100,
+     "collateralUsd": 915.631906
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "DrFgZSirTmp4zBNqjY81VbzaRzsVd22g23mG5qHPFmd9",
+   "owner": "DrFgZSirTmp4zBNqjY81VbzaRzsVd22g23mG5qHPFmd9",
+   "equityUsd": 312.58983768999997,
+   "healthMaintUsd": 46.28380356447062,
+   "healthInitUsd": 46.28380356447062,
+   "liabilitiesUsd": 12430.182807309999,
+   "assetsUsd": 312.590085,
+   "leverage": 40.76515327295188,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 210.38092529304936,
+     "notionalUsd": 12742.772645,
+     "entryPrice": 61.69,
+     "oraclePrice": 60.57,
+     "pnlUsd": -0.00024731,
+     "liqPrice": 60.35,
+     "maintWeightPct": 100,
+     "collateralUsd": 312.590085
     }
    ],
    "spot": []
@@ -640,22 +1325,22 @@
   {
    "address": "ACGiqNvEPAZSisWbZWjMx2zPypVA8EQsQEQMiKiQD1Fs",
    "owner": "ACGiqNvEPAZSisWbZWjMx2zPypVA8EQsQEQMiKiQD1Fs",
-   "equityUsd": 2486.9693840699997,
-   "healthMaintUsd": 2451.7337267448993,
-   "healthInitUsd": 2451.7337267448993,
-   "liabilitiesUsd": 9959.54137093,
+   "equityUsd": 2486.96927467,
+   "healthMaintUsd": 2363.1044904110367,
+   "healthInitUsd": 2363.1044904110367,
+   "liabilitiesUsd": 9959.54148033,
    "assetsUsd": 2486.969401,
-   "leverage": 5.0046899791870025,
+   "leverage": 5.004690199339736,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "ETH-PERP",
      "marketIndex": null,
-     "baseUi": 8.660309878999993,
+     "baseUi": 8.737029949388237,
      "notionalUsd": 12446.510755,
      "entryPrice": 1437.42,
-     "oraclePrice": 1437.19,
-     "pnlUsd": -0.00001693,
-     "liqPrice": 1154.09,
+     "oraclePrice": 1424.57,
+     "pnlUsd": -0.00012633,
+     "liqPrice": 1154.1,
      "maintWeightPct": 100,
      "collateralUsd": 2486.969401
     }
@@ -663,26 +1348,51 @@
    "spot": []
   },
   {
-   "address": "7vbxeNzperCcXzzPTZLWzL4F4WuWJijMfzTxD2RwRdWd",
-   "owner": "7vbxeNzperCcXzzPTZLWzL4F4WuWJijMfzTxD2RwRdWd",
-   "equityUsd": 53.21331964,
-   "healthMaintUsd": 32.149092282130965,
-   "healthInitUsd": 32.149092282130965,
-   "liabilitiesUsd": 11556.39124036,
-   "assetsUsd": 53.213324,
-   "leverage": 218.17102632464145,
+   "address": "5aLa2igHLjWdPaGvZHRkwR6bNMY3VZiio4Ut3Y3ZkoCP",
+   "owner": "5aLa2igHLjWdPaGvZHRkwR6bNMY3VZiio4Ut3Y3ZkoCP",
+   "equityUsd": 1227.45236186,
+   "healthMaintUsd": 1048.3304472262296,
+   "healthInitUsd": 1048.3304472262296,
+   "liabilitiesUsd": 11046.66611814,
+   "assetsUsd": 1227.452536,
+   "leverage": 9.999669935377868,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 189.11230754194494,
-     "notionalUsd": 11609.60456,
-     "entryPrice": 61.34,
-     "oraclePrice": 61.39,
-     "pnlUsd": -0.000004360000000000001,
-     "liqPrice": 61.22,
+     "baseUi": 201.2150570491803,
+     "notionalUsd": 12274.11848,
+     "entryPrice": 61.8,
+     "oraclePrice": 61,
+     "pnlUsd": -0.00017413999999999998,
+     "liqPrice": 55.79,
      "maintWeightPct": 100,
-     "collateralUsd": 53.213324
+     "collateralUsd": 1227.452536
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7vbxeNzperCcXzzPTZLWzL4F4WuWJijMfzTxD2RwRdWd",
+   "owner": "7vbxeNzperCcXzzPTZLWzL4F4WuWJijMfzTxD2RwRdWd",
+   "equityUsd": 82.18541436000001,
+   "healthMaintUsd": 70.3244512134723,
+   "healthInitUsd": 70.3244512134723,
+   "liabilitiesUsd": 12087.963185640001,
+   "assetsUsd": 82.185409,
+   "leverage": 148.08161149727394,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 200.92700346706292,
+     "notionalUsd": 12170.1486,
+     "entryPrice": 60.47,
+     "oraclePrice": 60.57,
+     "pnlUsd": 5.36e-06,
+     "liqPrice": 60.22,
+     "maintWeightPct": 100,
+     "collateralUsd": 82.185409
     }
    ],
    "spot": []
@@ -690,21 +1400,21 @@
   {
    "address": "HGLoB1vgmitUoDU4P3StQxfapT5QDGTXeSjeuaHLtJZx",
    "owner": "HGLoB1vgmitUoDU4P3StQxfapT5QDGTXeSjeuaHLtJZx",
-   "equityUsd": 1391.50031713,
-   "healthMaintUsd": 1375.0538362371562,
-   "healthInitUsd": 1375.0538362371562,
-   "liabilitiesUsd": 10157.06827187,
+   "equityUsd": 1391.5001770899999,
+   "healthMaintUsd": 1250.7612670272417,
+   "healthInitUsd": 1250.7612670272417,
+   "liabilitiesUsd": 10157.06841191,
    "assetsUsd": 1391.500314,
-   "leverage": 8.299364683451296,
+   "leverage": 8.299365518695913,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 188.36353921056923,
+     "baseUi": 190.664827290738,
      "notionalUsd": 11548.568589,
      "entryPrice": 61.22,
-     "oraclePrice": 61.31,
-     "pnlUsd": 0.00000313,
+     "oraclePrice": 60.57,
+     "pnlUsd": -0.00013691,
      "liqPrice": 54.01,
      "maintWeightPct": 100,
      "collateralUsd": 1391.500314
@@ -713,23 +1423,48 @@
    "spot": []
   },
   {
-   "address": "7wf1wzcPaz7DGtM2PW4dypjkDYMyDzNYK1D4shqfwvdD",
-   "owner": "7wf1wzcPaz7DGtM2PW4dypjkDYMyDzNYK1D4shqfwvdD",
-   "equityUsd": 142.30690728,
-   "healthMaintUsd": 356.52686290743156,
-   "healthInitUsd": 356.52686290743156,
-   "liabilitiesUsd": 10795.93724672,
-   "assetsUsd": 142.306684,
-   "leverage": 76.86376131046224,
+   "address": "7K77HFuRhK2yAMo1wfi8TT5vibM1jnvYANTjuV4PP1bU",
+   "owner": "7K77HFuRhK2yAMo1wfi8TT5vibM1jnvYANTjuV4PP1bU",
+   "equityUsd": 530.9316687600001,
+   "healthMaintUsd": 1043.3415540706746,
+   "healthInitUsd": 1043.3415540706746,
+   "liabilitiesUsd": 10722.27507724,
+   "assetsUsd": 530.931084,
+   "leverage": 21.1952072331305,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -178.26343145371578,
+     "baseUi": 0.24598409856670392,
+     "notionalUsd": 11253.206746,
+     "entryPrice": 43438.17,
+     "oraclePrice": 45747.7,
+     "pnlUsd": 0.00058476,
+     "liqPrice": 41506.2,
+     "maintWeightPct": 100,
+     "collateralUsd": 530.931084
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7wf1wzcPaz7DGtM2PW4dypjkDYMyDzNYK1D4shqfwvdD",
+   "owner": "7wf1wzcPaz7DGtM2PW4dypjkDYMyDzNYK1D4shqfwvdD",
+   "equityUsd": 142.30704694,
+   "healthMaintUsd": 507.6212398470689,
+   "healthInitUsd": 507.6212398470689,
+   "liabilitiesUsd": 10795.93710706,
+   "assetsUsd": 142.306684,
+   "leverage": 76.86368587644027,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -180.648128059455,
      "notionalUsd": -10938.244154,
      "entryPrice": 62.71,
-     "oraclePrice": 61.36,
-     "pnlUsd": 0.00022328,
+     "oraclePrice": 60.55,
+     "pnlUsd": 0.00036294,
      "liqPrice": 63.36,
      "maintWeightPct": 100,
      "collateralUsd": 142.306684
@@ -738,24 +1473,74 @@
    "spot": []
   },
   {
-   "address": "7E5Gk2dgfE6N2ZHyvLVkizKjz3xYDepcuUpiSf3weN6r",
-   "owner": "7E5Gk2dgfE6N2ZHyvLVkizKjz3xYDepcuUpiSf3weN6r",
-   "equityUsd": 416.02030238,
-   "healthMaintUsd": 320.6258635547395,
-   "healthInitUsd": 320.6258635547395,
-   "liabilitiesUsd": 9614.39063762,
-   "assetsUsd": 416.020385,
-   "leverage": 24.11038808110392,
+   "address": "48PPigRcQ4kpnxSmpW7CifXBEpsMtsEwwYwrmrUoFkw7",
+   "owner": "48PPigRcQ4kpnxSmpW7CifXBEpsMtsEwwYwrmrUoFkw7",
+   "equityUsd": 321.89018448999997,
+   "healthMaintUsd": 608.2426010176775,
+   "healthInitUsd": 608.2426010176775,
+   "liabilitiesUsd": 9905.033326510002,
+   "assetsUsd": 321.889863,
+   "leverage": 31.77146742515138,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 6.979230813120138,
+     "baseUi": 168.9562780604659,
+     "notionalUsd": 10226.923511,
+     "entryPrice": 58.62,
+     "oraclePrice": 60.53,
+     "pnlUsd": 0.00032149,
+     "liqPrice": 56.93,
+     "maintWeightPct": 100,
+     "collateralUsd": 321.889863
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "3VXnQAz9At7mwNwU61YrP7JR7PiBVPgesxf6jQM1y2xk",
+   "owner": "3VXnQAz9At7mwNwU61YrP7JR7PiBVPgesxf6jQM1y2xk",
+   "equityUsd": 405.9969896,
+   "healthMaintUsd": 320.27217469610963,
+   "healthInitUsd": 320.27217469610963,
+   "liabilitiesUsd": 9755.6635354,
+   "assetsUsd": 405.997062,
+   "leverage": 25.028906088716475,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 7.1234914300736065,
+     "notionalUsd": 10161.660525,
+     "entryPrice": 1435,
+     "oraclePrice": 1426.5,
+     "pnlUsd": -7.240000000000001e-05,
+     "liqPrice": 1381.54,
+     "maintWeightPct": 100,
+     "collateralUsd": 405.997062
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7E5Gk2dgfE6N2ZHyvLVkizKjz3xYDepcuUpiSf3weN6r",
+   "owner": "7E5Gk2dgfE6N2ZHyvLVkizKjz3xYDepcuUpiSf3weN6r",
+   "equityUsd": 416.02021513,
+   "healthMaintUsd": 234.81272276358212,
+   "healthInitUsd": 234.81272276358212,
+   "liabilitiesUsd": 9614.39072487,
+   "assetsUsd": 416.020385,
+   "leverage": 24.110393137664353,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 7.040861252281342,
      "notionalUsd": 10030.41094,
      "entryPrice": 1447.36,
-     "oraclePrice": 1437.18,
-     "pnlUsd": -0.00008262,
-     "liqPrice": 1391.24,
+     "oraclePrice": 1424.6,
+     "pnlUsd": -0.00016987,
+     "liqPrice": 1391.25,
      "maintWeightPct": 100,
      "collateralUsd": 416.020385
     }
@@ -763,24 +1548,74 @@
    "spot": []
   },
   {
-   "address": "6FNLc9n3AfDxFmdFu8gBBPvQ2dLUd9ThfGGXzfnLxfi1",
-   "owner": "6FNLc9n3AfDxFmdFu8gBBPvQ2dLUd9ThfGGXzfnLxfi1",
-   "equityUsd": 193.26871025,
-   "healthMaintUsd": 226.68391178017808,
-   "healthInitUsd": 226.68391178017808,
-   "liabilitiesUsd": 9284.507577749999,
-   "assetsUsd": 193.268664,
-   "leverage": 49.03937256962162,
+   "address": "92HAfjXSQ78JnSSkMUR3FCjzPjY1mv1EnXuAk4cADWZ5",
+   "owner": "92HAfjXSQ78JnSSkMUR3FCjzPjY1mv1EnXuAk4cADWZ5",
+   "equityUsd": 79.635789,
+   "healthMaintUsd": 162.87783219271034,
+   "healthInitUsd": 162.87783219271034,
+   "liabilitiesUsd": 9627.785811,
+   "assetsUsd": 79.635693,
+   "leverage": 121.89772615927745,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -0.20472879572647168,
+     "baseUi": -0.21222420413914325,
+     "notionalUsd": -9707.4216,
+     "entryPrice": 46254.32,
+     "oraclePrice": 45741.35,
+     "pnlUsd": 9.6e-05,
+     "liqPrice": 46508.83,
+     "maintWeightPct": 100,
+     "collateralUsd": 79.635693
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "3dURmcv51MdkiWpKAYQCqqKv2Z99cy55viMrTNrqwM6g",
+   "owner": "3dURmcv51MdkiWpKAYQCqqKv2Z99cy55viMrTNrqwM6g",
+   "equityUsd": 169.54433226,
+   "healthMaintUsd": 375.5389285288965,
+   "healthInitUsd": 375.5389285288965,
+   "liabilitiesUsd": 9426.50525074,
+   "assetsUsd": 169.54412,
+   "leverage": 56.599058518124004,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -158.4552441050198,
+     "notionalUsd": -9596.049583,
+     "entryPrice": 62.01,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00021226,
+     "liqPrice": 62.93,
+     "maintWeightPct": 100,
+     "collateralUsd": 169.54412
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "6FNLc9n3AfDxFmdFu8gBBPvQ2dLUd9ThfGGXzfnLxfi1",
+   "owner": "6FNLc9n3AfDxFmdFu8gBBPvQ2dLUd9ThfGGXzfnLxfi1",
+   "equityUsd": 193.26883574000001,
+   "healthMaintUsd": 357.7018903926209,
+   "healthInitUsd": 357.7018903926209,
+   "liabilitiesUsd": 9284.507452259999,
+   "assetsUsd": 193.268664,
+   "leverage": 49.03934072821873,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.20749332358382133,
      "notionalUsd": -9477.776288,
      "entryPrice": 46577.53,
-     "oraclePrice": 46294.3,
-     "pnlUsd": 0.00004625,
-     "liqPrice": 47401.54,
+     "oraclePrice": 45677.5,
+     "pnlUsd": 0.00017174,
+     "liqPrice": 47401.42,
      "maintWeightPct": 100,
      "collateralUsd": 193.268664
     }
@@ -788,26 +1623,126 @@
    "spot": []
   },
   {
-   "address": "Ddh2dpxNN81YugCmny3UXGvTpnBxxn9WUxJfSQCuj7c5",
-   "owner": "Ddh2dpxNN81YugCmny3UXGvTpnBxxn9WUxJfSQCuj7c5",
-   "equityUsd": 73.37113952,
-   "healthMaintUsd": 53.95973611156331,
-   "healthInitUsd": 53.95973611156331,
-   "liabilitiesUsd": 9378.83292048,
-   "assetsUsd": 73.371145,
-   "leverage": 128.82727625381168,
+   "address": "Gsm1eMtnLM5zqaf3mMkB9fvXtVJM6Eed554cgtYwXKK6",
+   "owner": "Gsm1eMtnLM5zqaf3mMkB9fvXtVJM6Eed554cgtYwXKK6",
+   "equityUsd": 280.88905661999996,
+   "healthMaintUsd": 339.25771474240344,
+   "healthInitUsd": 339.25771474240344,
+   "liabilitiesUsd": 8891.18558838,
+   "assetsUsd": 280.888987,
+   "leverage": 32.65372725933007,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -154.1706746044691,
-     "notionalUsd": -9452.20406,
-     "entryPrice": 61.35,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.00000548,
-     "liqPrice": 61.66,
+     "baseUi": -151.4543369385733,
+     "notionalUsd": -9172.074645,
+     "entryPrice": 61.1,
+     "oraclePrice": 60.56,
+     "pnlUsd": 6.962e-05,
+     "liqPrice": 62.8,
      "maintWeightPct": 100,
-     "collateralUsd": 73.371145
+     "collateralUsd": 280.888987
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "EGjKYHdApNdALLQtsNsux35SbKfvwSCFY7vMux6tFVKD",
+   "owner": "EGjKYHdApNdALLQtsNsux35SbKfvwSCFY7vMux6tFVKD",
+   "equityUsd": 93.85278954,
+   "healthMaintUsd": 80.10612411179012,
+   "healthInitUsd": 80.10612411179012,
+   "liabilitiesUsd": 9059.40546746,
+   "assetsUsd": 93.852789,
+   "leverage": 97.52782311386585,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -151.1436303996037,
+     "notionalUsd": -9153.258257,
+     "entryPrice": 60.64,
+     "oraclePrice": 60.56,
+     "pnlUsd": 5.4e-07,
+     "liqPrice": 61.09,
+     "maintWeightPct": 100,
+     "collateralUsd": 93.852789
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "HgmwhRVCDPVmEyhBSdP4MB6wWaS77qN7M1u6LUQTCYAk",
+   "owner": "HgmwhRVCDPVmEyhBSdP4MB6wWaS77qN7M1u6LUQTCYAk",
+   "equityUsd": 132.94541981,
+   "healthMaintUsd": 23.50772283742993,
+   "healthInitUsd": 23.50772283742993,
+   "liabilitiesUsd": 8846.46249019,
+   "assetsUsd": 132.945516,
+   "leverage": 67.54206292200959,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.1964543108593452,
+     "notionalUsd": 8979.40791,
+     "entryPrice": 46146.02,
+     "oraclePrice": 45707.36,
+     "pnlUsd": -9.619e-05,
+     "liqPrice": 45587.7,
+     "maintWeightPct": 100,
+     "collateralUsd": 132.945516
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7ydbQCc3ymWqvzoAUEMS88BsZqm6EcnqJUDfUzYNbwHg",
+   "owner": "7ydbQCc3ymWqvzoAUEMS88BsZqm6EcnqJUDfUzYNbwHg",
+   "equityUsd": 855.78568508,
+   "healthMaintUsd": 1018.669509062242,
+   "healthInitUsd": 1018.669509062242,
+   "liabilitiesUsd": 7701.88590492,
+   "assetsUsd": 855.785529,
+   "leverage": 9.999783519632041,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -141.2856461944857,
+     "notionalUsd": -8557.67159,
+     "entryPrice": 61.77,
+     "oraclePrice": 60.57,
+     "pnlUsd": 0.00015608,
+     "liqPrice": 67.78,
+     "maintWeightPct": 100,
+     "collateralUsd": 855.785529
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "8DKe4uNeMDBS4AN3uvmZgzzMDfUzYpLHBRPTKGYu1SD9",
+   "owner": "8DKe4uNeMDBS4AN3uvmZgzzMDfUzYpLHBRPTKGYu1SD9",
+   "equityUsd": 74.16970065,
+   "healthMaintUsd": 226.41982352377786,
+   "healthInitUsd": 226.41982352377786,
+   "liabilitiesUsd": 8236.12394335,
+   "assetsUsd": 74.169541,
+   "leverage": 112.04431959642808,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -137.2241354689564,
+     "notionalUsd": -8310.293644,
+     "entryPrice": 61.82,
+     "oraclePrice": 60.56,
+     "pnlUsd": 0.00015965,
+     "liqPrice": 62.21,
+     "maintWeightPct": 100,
+     "collateralUsd": 74.169541
     }
    ],
    "spot": []
@@ -815,22 +1750,22 @@
   {
    "address": "3gmhAgvg7oCB5FVGUdUnMuEkVeVQhr97xjDoHX2NuhMC",
    "owner": "3gmhAgvg7oCB5FVGUdUnMuEkVeVQhr97xjDoHX2NuhMC",
-   "equityUsd": 824.7963381,
-   "healthMaintUsd": 803.6086410848263,
-   "healthInitUsd": 803.6086410848263,
-   "liabilitiesUsd": 7430.825241900001,
+   "equityUsd": 824.7964356699999,
+   "healthMaintUsd": 911.97428723664,
+   "healthInitUsd": 911.97428723664,
+   "liabilitiesUsd": 7430.825144330001,
    "assetsUsd": 824.796347,
-   "leverage": 10.009284957566182,
+   "leverage": 10.009283773509255,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -0.17850274350276235,
+     "baseUi": -0.1806386881214116,
      "notionalUsd": -8255.62158,
      "entryPrice": 46254.94,
-     "oraclePrice": 46249.27,
-     "pnlUsd": -0.000008900000000000001,
-     "liqPrice": 50751.21,
+     "oraclePrice": 45702.4,
+     "pnlUsd": 8.867e-05,
+     "liqPrice": 50751.01,
      "maintWeightPct": 100,
      "collateralUsd": 824.796347
     }
@@ -838,23 +1773,73 @@
    "spot": []
   },
   {
-   "address": "BJiBCwx1EvEiGoQc7Yc36jQzU5iSyF4dsuQY8DkgftoX",
-   "owner": "BJiBCwx1EvEiGoQc7Yc36jQzU5iSyF4dsuQY8DkgftoX",
-   "equityUsd": 387.77198508,
-   "healthMaintUsd": 341.13085319330906,
-   "healthInitUsd": 341.13085319330906,
-   "liabilitiesUsd": 7371.91571492,
-   "assetsUsd": 387.772019,
-   "leverage": 20.0109548873138,
+   "address": "CVdA6TztAQFJpBcw8VuXvVmjmJdw2xUAoU77udCS97eh",
+   "owner": "CVdA6TztAQFJpBcw8VuXvVmjmJdw2xUAoU77udCS97eh",
+   "equityUsd": 34.2189551,
+   "healthMaintUsd": 186.4831936435128,
+   "healthInitUsd": 186.4831936435128,
+   "liabilitiesUsd": 8214.284044900001,
+   "assetsUsd": 34.218794,
+   "leverage": 241.0506976585033,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -5.398494274304637,
+     "baseUi": -135.132749017038,
+     "notionalUsd": -8248.503,
+     "entryPrice": 62.33,
+     "oraclePrice": 61.04,
+     "pnlUsd": 0.00016109999999999999,
+     "liqPrice": 62.42,
+     "maintWeightPct": 100,
+     "collateralUsd": 34.218794
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "HpjvdX3yg7BU7sqAZXGJi2b3XCWymTTJ1JtTWC9fmqTj",
+   "owner": "HpjvdX3yg7BU7sqAZXGJi2b3XCWymTTJ1JtTWC9fmqTj",
+   "equityUsd": 194.51447414,
+   "healthMaintUsd": 322.37501849661305,
+   "healthInitUsd": 322.37501849661305,
+   "liabilitiesUsd": 7579.73248586,
+   "assetsUsd": 194.514341,
+   "leverage": 39.96744712377834,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -128.43626234924832,
+     "notionalUsd": -7774.24696,
+     "entryPrice": 61.66,
+     "oraclePrice": 60.53,
+     "pnlUsd": 0.00013314,
+     "liqPrice": 63.04,
+     "maintWeightPct": 100,
+     "collateralUsd": 194.514341
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "BJiBCwx1EvEiGoQc7Yc36jQzU5iSyF4dsuQY8DkgftoX",
+   "owner": "BJiBCwx1EvEiGoQc7Yc36jQzU5iSyF4dsuQY8DkgftoX",
+   "equityUsd": 387.772055,
+   "healthMaintUsd": 414.54873319199373,
+   "healthInitUsd": 414.54873319199373,
+   "liabilitiesUsd": 7371.915645,
+   "assetsUsd": 387.772019,
+   "leverage": 20.01095127909617,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -5.447420935505837,
      "notionalUsd": -7759.6877,
      "entryPrice": 1432.84,
-     "oraclePrice": 1437.38,
-     "pnlUsd": -0.00003392,
+     "oraclePrice": 1424.47,
+     "pnlUsd": 3.6e-05,
      "liqPrice": 1500.57,
      "maintWeightPct": 100,
      "collateralUsd": 387.772019
@@ -865,21 +1850,21 @@
   {
    "address": "E5iUtHAoYyrAATguWJydApLFJDs9ztTqsvBxvPTRRNtd",
    "owner": "E5iUtHAoYyrAATguWJydApLFJDs9ztTqsvBxvPTRRNtd",
-   "equityUsd": 357.48003260999997,
-   "healthMaintUsd": 319.5563606424268,
-   "healthInitUsd": 319.5563606424268,
-   "liabilitiesUsd": 7328.16373139,
+   "equityUsd": 357.48012936,
+   "healthMaintUsd": 421.3397836274769,
+   "healthInitUsd": 421.3397836274769,
+   "liabilitiesUsd": 7328.16363464,
    "assetsUsd": 357.480058,
-   "leverage": 21.499505043362262,
+   "leverage": 21.499499224641326,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -125.316219859775,
+     "baseUi": -126.90957338177014,
      "notionalUsd": -7685.643764,
      "entryPrice": 61.2,
-     "oraclePrice": 61.33,
-     "pnlUsd": -0.00002539,
+     "oraclePrice": 60.56,
+     "pnlUsd": 7.136e-05,
      "liqPrice": 63.88,
      "maintWeightPct": 100,
      "collateralUsd": 357.480058
@@ -888,35 +1873,410 @@
    "spot": []
   },
   {
-   "address": "CZnSiz1kPBp2Jb8zsnsECi6BQp1jYew8wAoEYE5KPZs6",
-   "owner": "CZnSiz1kPBp2Jb8zsnsECi6BQp1jYew8wAoEYE5KPZs6",
-   "equityUsd": 1913.7698067600002,
-   "healthMaintUsd": 1149.1070269349955,
-   "healthInitUsd": 1149.1070269349955,
-   "liabilitiesUsd": 3497.5846892399995,
-   "assetsUsd": 1913.7708400000001,
-   "leverage": 2.8275890218800077,
+   "address": "4hLMX5KEQxJHucEvPQXPpVUS7jG11tZU6267YA81aumH",
+   "owner": "4hLMX5KEQxJHucEvPQXPpVUS7jG11tZU6267YA81aumH",
+   "equityUsd": 147.52293049,
+   "healthMaintUsd": 110.41936166448264,
+   "healthInitUsd": 110.41936166448264,
+   "liabilitiesUsd": 7511.56551951,
+   "assetsUsd": 147.522956,
+   "leverage": 51.91795217570722,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -24.602143450635385,
+     "baseUi": 125.47654734600263,
+     "notionalUsd": 7659.08845,
+     "entryPrice": 61.17,
+     "oraclePrice": 61.04,
+     "pnlUsd": -2.551e-05,
+     "liqPrice": 60.16,
+     "maintWeightPct": 100,
+     "collateralUsd": 147.522956
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "hL5kU6JmvPPgvyB3AnNyFtQRK8Du6bGADCbbK7LMmW3",
+   "owner": "hL5kU6JmvPPgvyB3AnNyFtQRK8Du6bGADCbbK7LMmW3",
+   "equityUsd": 793.72821971,
+   "healthMaintUsd": 506.2697685316162,
+   "healthInitUsd": 506.2697685316162,
+   "liabilitiesUsd": 6796.55887929,
+   "assetsUsd": 793.728479,
+   "leverage": 9.56282882542997,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -125.31429914148919,
+     "notionalUsd": -7590.287099,
+     "entryPrice": 58.64,
+     "oraclePrice": 60.57,
+     "pnlUsd": -0.00025929,
+     "liqPrice": 64.61,
+     "maintWeightPct": 100,
+     "collateralUsd": 793.728479
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "4EBaA6qBici5ZoqQL9QvFTgt8amWUGx4edrqbJ1cBstP",
+   "owner": "4EBaA6qBici5ZoqQL9QvFTgt8amWUGx4edrqbJ1cBstP",
+   "equityUsd": 203.34307182999999,
+   "healthMaintUsd": 63.24481314590139,
+   "healthInitUsd": 63.24481314590139,
+   "liabilitiesUsd": 7361.23261817,
+   "assetsUsd": 203.343202,
+   "leverage": 37.20104954608033,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 124.0094375409836,
+     "notionalUsd": 7564.57569,
+     "entryPrice": 61.99,
+     "oraclePrice": 61,
+     "pnlUsd": -0.00013016999999999998,
+     "liqPrice": 60.49,
+     "maintWeightPct": 100,
+     "collateralUsd": 203.343202
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "AT7b96Z9SL3kcRbGrpwAqwkmoqk8bdAJFqPywWdcjYve",
+   "owner": "AT7b96Z9SL3kcRbGrpwAqwkmoqk8bdAJFqPywWdcjYve",
+   "equityUsd": 3734.23580737,
+   "healthMaintUsd": 3767.222986729568,
+   "healthInitUsd": 3767.222986729568,
+   "liabilitiesUsd": 3734.69969663,
+   "assetsUsd": 3734.235708,
+   "leverage": 2.000124226022118,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.163432964422553,
+     "notionalUsd": 7468.935504,
+     "entryPrice": 45040.55,
+     "oraclePrice": 45700.3,
+     "pnlUsd": 9.937e-05,
+     "liqPrice": 22649.73,
+     "maintWeightPct": 100,
+     "collateralUsd": 3734.235708
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7um5iZtw8aJVYWAQAvtihRbhPQSKto2o7fuBCxPNXsfP",
+   "owner": "7um5iZtw8aJVYWAQAvtihRbhPQSKto2o7fuBCxPNXsfP",
+   "equityUsd": 63.8957825,
+   "healthMaintUsd": 184.96727852043057,
+   "healthInitUsd": 184.96727852043057,
+   "liabilitiesUsd": 7213.9175145,
+   "assetsUsd": 63.895654,
+   "leverage": 113.90130948001145,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.15927193693474848,
+     "notionalUsd": -7277.813297,
+     "entryPrice": 46572.74,
+     "oraclePrice": 45694.26,
+     "pnlUsd": 0.0001285,
+     "liqPrice": 46855.59,
+     "maintWeightPct": 100,
+     "collateralUsd": 63.895654
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "Bd3QiqHqxTasDirayZoRpg1uDNhik9KLJ82Q52rmxWqK",
+   "owner": "Bd3QiqHqxTasDirayZoRpg1uDNhik9KLJ82Q52rmxWqK",
+   "equityUsd": 93.96756853,
+   "healthMaintUsd": 185.54051687387096,
+   "healthInitUsd": 185.54051687387096,
+   "liabilitiesUsd": 7074.52894047,
+   "assetsUsd": 93.967469,
+   "leverage": 76.28692134043452,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -5.032289581607581,
+     "notionalUsd": -7168.496509,
+     "entryPrice": 1446.32,
+     "oraclePrice": 1424.5,
+     "pnlUsd": 9.953e-05,
+     "liqPrice": 1461.37,
+     "maintWeightPct": 100,
+     "collateralUsd": 93.967469
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "4KjZPfe9kbgPcrnLeXNf1axQQX9Tag28BQ6haidFzXkp",
+   "owner": "4KjZPfe9kbgPcrnLeXNf1axQQX9Tag28BQ6haidFzXkp",
+   "equityUsd": 85.92256263,
+   "healthMaintUsd": 59.81557140970594,
+   "healthInitUsd": 59.81557140970594,
+   "liabilitiesUsd": 7019.22903737,
+   "assetsUsd": 85.922578,
+   "leverage": 82.6925010441812,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 117.28543413667877,
+     "notionalUsd": 7105.1516,
+     "entryPrice": 60.64,
+     "oraclePrice": 60.58,
+     "pnlUsd": -1.537e-05,
+     "liqPrice": 60.07,
+     "maintWeightPct": 100,
+     "collateralUsd": 85.922578
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "CTZrMBUkCSArqbqczW1paS4MiTEUJsQku6TN5ziPGLsL",
+   "owner": "CTZrMBUkCSArqbqczW1paS4MiTEUJsQku6TN5ziPGLsL",
+   "equityUsd": 678.2973729600001,
+   "healthMaintUsd": 635.5995954314845,
+   "healthInitUsd": 635.5995954314845,
+   "liabilitiesUsd": 6104.24535704,
+   "assetsUsd": 678.297408,
+   "leverage": 9.999364586069206,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.14842863007748003,
+     "notionalUsd": 6782.54273,
+     "entryPrice": 45877.48,
+     "oraclePrice": 45695.65,
+     "pnlUsd": -3.5039999999999997e-05,
+     "liqPrice": 41413.46,
+     "maintWeightPct": 100,
+     "collateralUsd": 678.297408
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "66a2x5btZHVGK12fm5oNignPqYU6GwyaLm3ZdByyv2iF",
+   "owner": "66a2x5btZHVGK12fm5oNignPqYU6GwyaLm3ZdByyv2iF",
+   "equityUsd": 134.88281461999998,
+   "healthMaintUsd": 122.29322188387764,
+   "healthInitUsd": 122.29322188387764,
+   "liabilitiesUsd": 6600.61663538,
+   "assetsUsd": 134.882817,
+   "leverage": 49.93593490005125,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.1474087195148107,
+     "notionalUsd": 6735.49945,
+     "entryPrice": 45654.02,
+     "oraclePrice": 45692.68,
+     "pnlUsd": -2.38e-06,
+     "liqPrice": 44863.06,
+     "maintWeightPct": 100,
+     "collateralUsd": 134.882817
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "2cTVMi6HsK65MNmi9jYc1j1bVmppHbBQ8nzSaoZ81uZ5",
+   "owner": "2cTVMi6HsK65MNmi9jYc1j1bVmppHbBQ8nzSaoZ81uZ5",
+   "equityUsd": 45.294112,
+   "healthMaintUsd": 63.762047764128354,
+   "healthInitUsd": 63.762047764128354,
+   "liabilitiesUsd": 6666.211088,
+   "assetsUsd": 45.294084,
+   "leverage": 148.17610730507312,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -109.9345651105651,
+     "notionalUsd": -6711.5052,
+     "entryPrice": 61.38,
+     "oraclePrice": 61.05,
+     "pnlUsd": 2.8e-05,
+     "liqPrice": 61.63,
+     "maintWeightPct": 100,
+     "collateralUsd": 45.294084
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7TJwDUKimtXeycXvMitzZB3xDdwbsnRwkgXussb3aUEn",
+   "owner": "7TJwDUKimtXeycXvMitzZB3xDdwbsnRwkgXussb3aUEn",
+   "equityUsd": 269.83651524,
+   "healthMaintUsd": 164.25242769119694,
+   "healthInitUsd": 164.25242769119694,
+   "liabilitiesUsd": 5901.605840759999,
+   "assetsUsd": 269.836614,
+   "leverage": 22.871042306898122,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.13502049132034274,
+     "notionalUsd": 6171.442356,
+     "entryPrice": 46394.01,
+     "oraclePrice": 45707.45,
+     "pnlUsd": -9.876000000000001e-05,
+     "liqPrice": 44490.95,
+     "maintWeightPct": 100,
+     "collateralUsd": 269.836614
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "8bTcKsht8j5i2Fo2RzVaonBQV2rtn6e7QTm9NZRudmZw",
+   "owner": "8bTcKsht8j5i2Fo2RzVaonBQV2rtn6e7QTm9NZRudmZw",
+   "equityUsd": 595.71106122,
+   "healthMaintUsd": 696.2144420140814,
+   "healthInitUsd": 696.2144420140814,
+   "liabilitiesUsd": 5361.082978779999,
+   "assetsUsd": 595.710964,
+   "leverage": 9.999468580960453,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -4.181468120204693,
+     "notionalUsd": -5956.79404,
+     "entryPrice": 1450,
+     "oraclePrice": 1424.57,
+     "pnlUsd": 9.722e-05,
+     "liqPrice": 1591.07,
+     "maintWeightPct": 100,
+     "collateralUsd": 595.710964
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "2kwYxBFL1CE7xRdxMe2vkirShL8irWNZzvNiSA2YPMiN",
+   "owner": "2kwYxBFL1CE7xRdxMe2vkirShL8irWNZzvNiSA2YPMiN",
+   "equityUsd": 180.98621708000002,
+   "healthMaintUsd": 290.3508354934767,
+   "healthInitUsd": 290.3508354934767,
+   "liabilitiesUsd": 5698.860969920001,
+   "assetsUsd": 180.986105,
+   "leverage": 32.48781748060392,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -97.1073028406276,
+     "notionalUsd": -5879.847187,
+     "entryPrice": 61.8,
+     "oraclePrice": 60.55,
+     "pnlUsd": 0.00011208,
+     "liqPrice": 63.54,
+     "maintWeightPct": 100,
+     "collateralUsd": 180.986105
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "FJ22FpqxexW3edByH2odRbhvLk8BCsHLnDmsKGhMctcM",
+   "owner": "FJ22FpqxexW3edByH2odRbhvLk8BCsHLnDmsKGhMctcM",
+   "equityUsd": 60.200224950000006,
+   "healthMaintUsd": 17.030313085489656,
+   "healthInitUsd": 17.030313085489656,
+   "liabilitiesUsd": 5716.86042505,
+   "assetsUsd": 60.200259,
+   "leverage": 95.96410403446507,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 94.61285047494268,
+     "notionalUsd": 5777.06065,
+     "entryPrice": 61.35,
+     "oraclePrice": 61.06,
+     "pnlUsd": -3.4049999999999994e-05,
+     "liqPrice": 60.88,
+     "maintWeightPct": 100,
+     "collateralUsd": 60.200259
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "2vJZW8twc8pjzoyAdn2a22u7b5aNpnuAANH82sXTSELr",
+   "owner": "2vJZW8twc8pjzoyAdn2a22u7b5aNpnuAANH82sXTSELr",
+   "equityUsd": 904.35923025,
+   "healthMaintUsd": 1029.6439597753931,
+   "healthInitUsd": 1029.6439597753931,
+   "liabilitiesUsd": 4521.65832975,
+   "assetsUsd": 904.359119,
+   "leverage": 5.999847603147743,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -89.61218100743189,
+     "notionalUsd": -5426.01756,
+     "entryPrice": 61.89,
+     "oraclePrice": 60.55,
+     "pnlUsd": 0.00011125,
+     "liqPrice": 72.04,
+     "maintWeightPct": 100,
+     "collateralUsd": 904.359119
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "CZnSiz1kPBp2Jb8zsnsECi6BQp1jYew8wAoEYE5KPZs6",
+   "owner": "CZnSiz1kPBp2Jb8zsnsECi6BQp1jYew8wAoEYE5KPZs6",
+   "equityUsd": 1913.76978803,
+   "healthMaintUsd": 1131.8728973543116,
+   "healthInitUsd": 1131.8728973543116,
+   "liabilitiesUsd": 3497.5847079699997,
+   "assetsUsd": 1913.7708400000001,
+   "leverage": 2.827589049553526,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -24.94350123885035,
      "notionalUsd": -1510.079565,
      "entryPrice": 61.23,
-     "oraclePrice": 61.38,
-     "pnlUsd": -0.00000555,
+     "oraclePrice": 60.54,
+     "pnlUsd": 1.515e-05,
      "liqPrice": 65.15,
      "maintWeightPct": 100,
      "collateralUsd": 100.674772
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 63.559383040078195,
+     "baseUi": 64.44127735381566,
      "notionalUsd": 3901.274931,
      "entryPrice": 83.16,
-     "oraclePrice": 61.38,
-     "pnlUsd": -0.0010276900000000002,
+     "oraclePrice": 60.54,
+     "pnlUsd": -0.00106712,
      "liqPrice": 44.76,
      "maintWeightPct": 100,
      "collateralUsd": 1813.096068
@@ -925,23 +2285,233 @@
    "spot": []
   },
   {
-   "address": "2YEtbqQb4nAkny4UcPW9qHAeAWuiVgBqNXfFJps7hqZW",
-   "owner": "2YEtbqQb4nAkny4UcPW9qHAeAWuiVgBqNXfFJps7hqZW",
-   "equityUsd": 271.60785379,
-   "healthMaintUsd": 285.11228347147994,
-   "healthInitUsd": 285.11228347147994,
-   "liabilitiesUsd": 4741.139915209999,
-   "assetsUsd": 271.607831,
-   "leverage": 18.455827764375783,
+   "address": "DiNiBMvTGkABeZfHYv8FmjGt8iMmajDavBzz37fS6L99",
+   "owner": "DiNiBMvTGkABeZfHYv8FmjGt8iMmajDavBzz37fS6L99",
+   "equityUsd": 898.5754195100002,
+   "healthMaintUsd": 869.9733887334323,
+   "healthInitUsd": 869.9733887334323,
+   "liabilitiesUsd": 4482.68725149,
+   "assetsUsd": 898.575398,
+   "leverage": 5.988659999106632,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": 81.69406403194263,
+     "baseUi": 0.043790324046208425,
+     "notionalUsd": 2000,
+     "entryPrice": 43244.1,
+     "oraclePrice": 45672.19,
+     "pnlUsd": 0.00010987,
+     "liqPrice": 33060.12,
+     "maintWeightPct": 100,
+     "collateralUsd": 476.425211
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 4.944108656864365,
+     "notionalUsd": 299.266897,
+     "entryPrice": 57.87,
+     "oraclePrice": 60.53,
+     "pnlUsd": 1.3369999999999999e-05,
+     "liqPrice": 45.5,
+     "maintWeightPct": 100,
+     "collateralUsd": 64.811653
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.06530706440834126,
+     "notionalUsd": -2982.716654,
+     "entryPrice": 44204.72,
+     "oraclePrice": 45672.19,
+     "pnlUsd": -0.0001026,
+     "liqPrice": 49234.08,
+     "maintWeightPct": 100,
+     "collateralUsd": 347.410142
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -0.06973121496902525,
+     "notionalUsd": -99.27912,
+     "entryPrice": 1438.15,
+     "oraclePrice": 1423.74,
+     "pnlUsd": 8.7e-07,
+     "liqPrice": 1578.05,
+     "maintWeightPct": 100,
+     "collateralUsd": 9.928392
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "DKXSktawVAHpM3ASxnKFvwsLgqHARhPpdf5TXrunNZCN",
+   "owner": "DKXSktawVAHpM3ASxnKFvwsLgqHARhPpdf5TXrunNZCN",
+   "equityUsd": 263.28358204,
+   "healthMaintUsd": 242.90406098525077,
+   "healthInitUsd": 242.90406098525077,
+   "liabilitiesUsd": 4992.746843960001,
+   "assetsUsd": 263.283594,
+   "leverage": 19.96338087348517,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -86.1361918387414,
+     "notionalUsd": -5256.030426,
+     "entryPrice": 60.95,
+     "oraclePrice": 61.02,
+     "pnlUsd": -1.196e-05,
+     "liqPrice": 63.84,
+     "maintWeightPct": 100,
+     "collateralUsd": 263.283594
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "Ghe74U54qzzLmD3DLjM8s9CWYWzs663woWxQoNwKGd82",
+   "owner": "Ghe74U54qzzLmD3DLjM8s9CWYWzs663woWxQoNwKGd82",
+   "equityUsd": 537.93520593,
+   "healthMaintUsd": 3410.2305763520485,
+   "healthInitUsd": 3410.2305763520485,
+   "liabilitiesUsd": 4664.74934407,
+   "assetsUsd": 537.933763,
+   "leverage": 9.671582176900706,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -9.024284478203434,
+     "notionalUsd": -546.510668,
+     "entryPrice": 73.15,
+     "oraclePrice": 60.56,
+     "pnlUsd": 9.308e-05,
+     "liqPrice": 81.22,
+     "maintWeightPct": 100,
+     "collateralUsd": 62.106308
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.06340775513642984,
+     "notionalUsd": -2897.458586,
+     "entryPrice": 85528.01,
+     "oraclePrice": 45695.65,
+     "pnlUsd": 0.00133846,
+     "liqPrice": 93222.24,
+     "maintWeightPct": 100,
+     "collateralUsd": 275.963459
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -1.2345673723816477,
+     "notionalUsd": -1758.715296,
+     "entryPrice": 1435.59,
+     "oraclePrice": 1424.56,
+     "pnlUsd": 1.1390000000000001e-05,
+     "liqPrice": 1594.85,
+     "maintWeightPct": 100,
+     "collateralUsd": 199.863996
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "C1VAMPLKZznDXRJTUFQG8XmxUV7ohYEn5sHz5fZA1sty",
+   "owner": "C1VAMPLKZznDXRJTUFQG8XmxUV7ohYEn5sHz5fZA1sty",
+   "equityUsd": 103.77561979000001,
+   "healthMaintUsd": 552.2931757940385,
+   "healthInitUsd": 552.2931757940385,
+   "liabilitiesUsd": 5075.1089802100005,
+   "assetsUsd": 103.775108,
+   "leverage": 49.90463666205968,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.11332438213421767,
+     "notionalUsd": 5178.8846,
+     "entryPrice": 41526.31,
+     "oraclePrice": 45699.65,
+     "pnlUsd": 0.00051179,
+     "liqPrice": 40826.09,
+     "maintWeightPct": 100,
+     "collateralUsd": 103.775108
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "CRfVkiKHNyFgrmm6PLvs6LVcyLp2bjnmK8BPFJL5QNie",
+   "owner": "CRfVkiKHNyFgrmm6PLvs6LVcyLp2bjnmK8BPFJL5QNie",
+   "equityUsd": 205.23895852,
+   "healthMaintUsd": 251.89726090527745,
+   "healthInitUsd": 251.89726090527745,
+   "liabilitiesUsd": 4924.89404148,
+   "assetsUsd": 205.238907,
+   "leverage": 24.995902517699054,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.11212876069676272,
+     "notionalUsd": -5130.133,
+     "entryPrice": 46272.48,
+     "oraclePrice": 45752.16,
+     "pnlUsd": 5.152e-05,
+     "liqPrice": 47998.66,
+     "maintWeightPct": 100,
+     "collateralUsd": 205.238907
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "9ZSKJ8MTYtQP1zvKE5ScDNyCJmf53pC3CxK4SXCjXu7s",
+   "owner": "9ZSKJ8MTYtQP1zvKE5ScDNyCJmf53pC3CxK4SXCjXu7s",
+   "equityUsd": 202.47139101,
+   "healthMaintUsd": 186.21492543824297,
+   "healthInitUsd": 186.21492543824297,
+   "liabilitiesUsd": 4877.33756599,
+   "assetsUsd": 202.4714,
+   "leverage": 25.089020881716124,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 83.88059704425363,
+     "notionalUsd": 5079.808957,
+     "entryPrice": 60.6,
+     "oraclePrice": 60.56,
+     "pnlUsd": -8.99e-06,
+     "liqPrice": 58.34,
+     "maintWeightPct": 100,
+     "collateralUsd": 202.4714
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "2YEtbqQb4nAkny4UcPW9qHAeAWuiVgBqNXfFJps7hqZW",
+   "owner": "2YEtbqQb4nAkny4UcPW9qHAeAWuiVgBqNXfFJps7hqZW",
+   "equityUsd": 271.60782158999996,
+   "healthMaintUsd": 254.87154475807787,
+   "healthInitUsd": 254.87154475807787,
+   "liabilitiesUsd": 4741.13994741,
+   "assetsUsd": 271.607831,
+   "leverage": 18.455829952374827,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 82.2166273413154,
      "notionalUsd": 5012.747769,
      "entryPrice": 61.01,
-     "oraclePrice": 61.36,
-     "pnlUsd": 0.00002279,
+     "oraclePrice": 60.97,
+     "pnlUsd": -9.41e-06,
      "liqPrice": 57.87,
      "maintWeightPct": 100,
      "collateralUsd": 271.607831
@@ -950,187 +2520,88 @@
    "spot": []
   },
   {
-   "address": "66a2x5btZHVGK12fm5oNignPqYU6GwyaLm3ZdByyv2iF",
-   "owner": "66a2x5btZHVGK12fm5oNignPqYU6GwyaLm3ZdByyv2iF",
-   "equityUsd": 96.35248595,
-   "healthMaintUsd": 83.0902535901936,
-   "healthInitUsd": 83.0902535901936,
-   "liabilitiesUsd": 4715.215214049999,
-   "assetsUsd": 96.352492,
-   "leverage": 49.93714124300702,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.10390307943102121,
-     "notionalUsd": 4811.5677,
-     "entryPrice": 46310.8,
-     "oraclePrice": 46308.23,
-     "pnlUsd": -0.00000605,
-     "liqPrice": 45508.54,
-     "maintWeightPct": 100,
-     "collateralUsd": 96.352492
-    }
-   ],
-   "spot": []
-  },
-  {
    "address": "J3vv4T9dfUsoYPSW5n6ivxJ5BHeU1odbf7svqYbK5gq2",
    "owner": "J3vv4T9dfUsoYPSW5n6ivxJ5BHeU1odbf7svqYbK5gq2",
-   "equityUsd": 164.82507197,
-   "healthMaintUsd": 123.4363362246499,
-   "healthInitUsd": 123.4363362246499,
-   "liabilitiesUsd": 4627.31724703,
-   "assetsUsd": 164.825107,
-   "leverage": 29.074110277787245,
+   "equityUsd": 121.24326504,
+   "healthMaintUsd": 110.6523534269196,
+   "healthInitUsd": 110.6523534269196,
+   "liabilitiesUsd": 4878.75673496,
+   "assetsUsd": 121.243268,
+   "leverage": 41.23940408855225,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 78.12426343332245,
-     "notionalUsd": 4792.142319,
-     "entryPrice": 61.72,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.00003503,
-     "liqPrice": 59.76,
+     "baseUi": 82.57638315441784,
+     "notionalUsd": 5000,
+     "entryPrice": 60.51,
+     "oraclePrice": 60.55,
+     "pnlUsd": -2.96e-06,
+     "liqPrice": 59.21,
      "maintWeightPct": 100,
-     "collateralUsd": 164.825107
+     "collateralUsd": 121.243268
     }
    ],
    "spot": []
   },
   {
-   "address": "Adq5ejkvPyHbq1Vy7PJ47wUEbJkvCPSar6mx7P4CdFA8",
-   "owner": "Adq5ejkvPyHbq1Vy7PJ47wUEbJkvCPSar6mx7P4CdFA8",
-   "equityUsd": 181.13790767,
-   "healthMaintUsd": 158.88683458342842,
-   "healthInitUsd": 158.88683458342842,
-   "liabilitiesUsd": 4435.61651333,
-   "assetsUsd": 181.137923,
-   "leverage": 25.487511037230696,
+   "address": "AC8RbiEyy3U8qaVHRyuXa2VP8U71FjqBwAjD3cjyVpQw",
+   "owner": "AC8RbiEyy3U8qaVHRyuXa2VP8U71FjqBwAjD3cjyVpQw",
+   "equityUsd": 268.61433916000004,
+   "healthMaintUsd": 208.90124745460525,
+   "healthInitUsd": 208.90124745460525,
+   "liabilitiesUsd": 4277.00093284,
+   "assetsUsd": 268.614396,
+   "leverage": 16.922459486767778,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 75.30181733811776,
-     "notionalUsd": 4616.754421,
-     "entryPrice": 61.44,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.00001533,
-     "liqPrice": 59.2,
+     "baseUi": 45.70104615384616,
+     "notionalUsd": 2768.569376,
+     "entryPrice": 62.22,
+     "oraclePrice": 60.58,
+     "pnlUsd": -7.65e-05,
+     "liqPrice": 58.57,
      "maintWeightPct": 100,
-     "collateralUsd": 181.137923
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "DiNiBMvTGkABeZfHYv8FmjGt8iMmajDavBzz37fS6L99",
-   "owner": "DiNiBMvTGkABeZfHYv8FmjGt8iMmajDavBzz37fS6L99",
-   "equityUsd": 800.36955333,
-   "healthMaintUsd": 766.2496858961877,
-   "healthInitUsd": 766.2496858961877,
-   "liabilitiesUsd": 3795.2730136700006,
-   "assetsUsd": 800.369529,
-   "leverage": 5.741900785555211,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.043190816595812136,
-     "notionalUsd": 2000,
-     "entryPrice": 43244.1,
-     "oraclePrice": 46306.14,
-     "pnlUsd": 0.00013921000000000002,
-     "liqPrice": 33059.69,
-     "maintWeightPct": 100,
-     "collateralUsd": 476.425211
+     "collateralUsd": 169.87342
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -0.06905941193247032,
-     "notionalUsd": -99.27912,
-     "entryPrice": 1438.15,
-     "oraclePrice": 1437.59,
-     "pnlUsd": -8e-8,
-     "liqPrice": 1578.06,
+     "baseUi": -29.33387084846484,
+     "notionalUsd": -1777.045896,
+     "entryPrice": 61.33,
+     "oraclePrice": 60.58,
+     "pnlUsd": 1.966e-05,
+     "liqPrice": 64.57,
      "maintWeightPct": 100,
-     "collateralUsd": 9.928392
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 4.874847646196448,
-     "notionalUsd": 299.266897,
-     "entryPrice": 57.87,
-     "oraclePrice": 61.39,
-     "pnlUsd": 0.00001782,
-     "liqPrice": 45.5,
-     "maintWeightPct": 100,
-     "collateralUsd": 64.811653
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -0.04744719706717079,
-     "notionalUsd": -2197.09655,
-     "entryPrice": 43720.59,
-     "oraclePrice": 46306.14,
-     "pnlUsd": -0.00013262000000000001,
-     "liqPrice": 48560.49,
-     "maintWeightPct": 100,
-     "collateralUsd": 249.204273
+     "collateralUsd": 98.740976
     }
    ],
    "spot": []
   },
   {
-   "address": "GHD4aPtxszraFR86G51BDsTsdoCchg6CgxY56t4G55Vd",
-   "owner": "GHD4aPtxszraFR86G51BDsTsdoCchg6CgxY56t4G55Vd",
-   "equityUsd": 46.78953085,
-   "healthMaintUsd": 39.52042015822072,
-   "healthInitUsd": 39.52042015822072,
-   "liabilitiesUsd": 4529.37685615,
-   "assetsUsd": 46.789531,
-   "leverage": 97.80321161309529,
+   "address": "73aU1AAWtCQ1gR8uSCqqfjFPDkkFS7FbiC9SvACmewZo",
+   "owner": "73aU1AAWtCQ1gR8uSCqqfjFPDkkFS7FbiC9SvACmewZo",
+   "equityUsd": 46.081556590000005,
+   "healthMaintUsd": 89.95886557020303,
+   "healthInitUsd": 89.95886557020303,
+   "liabilitiesUsd": 4492.56037541,
+   "assetsUsd": 46.081507,
+   "leverage": 98.49150653441501,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -74.56683048720875,
-     "notionalUsd": -4576.166387,
-     "entryPrice": 61.44,
-     "oraclePrice": 61.37,
-     "pnlUsd": -1.5e-7,
-     "liqPrice": 61.9,
+     "baseUi": -0.09920693615893948,
+     "notionalUsd": -4538.641932,
+     "entryPrice": 46310.95,
+     "oraclePrice": 45749.24,
+     "pnlUsd": 4.9590000000000005e-05,
+     "liqPrice": 46656.02,
      "maintWeightPct": 100,
-     "collateralUsd": 46.789531
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "9ZSKJ8MTYtQP1zvKE5ScDNyCJmf53pC3CxK4SXCjXu7s",
-   "owner": "9ZSKJ8MTYtQP1zvKE5ScDNyCJmf53pC3CxK4SXCjXu7s",
-   "equityUsd": 181.14646143,
-   "healthMaintUsd": 163.69704926816559,
-   "healthInitUsd": 163.69704926816559,
-   "liabilitiesUsd": 4365.33538657,
-   "assetsUsd": 181.146472,
-   "leverage": 25.098375160681165,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 74.07106301726947,
-     "notionalUsd": 4546.481848,
-     "entryPrice": 61.45,
-     "oraclePrice": 61.38,
-     "pnlUsd": -0.00001057,
-     "liqPrice": 59.17,
-     "maintWeightPct": 100,
-     "collateralUsd": 181.146472
+     "collateralUsd": 46.081507
     }
    ],
    "spot": []
@@ -1138,22 +2609,22 @@
   {
    "address": "2WyQQke9WdsrwTY1xVDgMcWGq7JjvTx8kYwcCRQoWbRG",
    "owner": "2WyQQke9WdsrwTY1xVDgMcWGq7JjvTx8kYwcCRQoWbRG",
-   "equityUsd": 89.81004596,
-   "healthMaintUsd": 109.82720266115064,
-   "healthInitUsd": 109.82720266115064,
-   "liabilitiesUsd": 4396.80912904,
+   "equityUsd": 89.81008311999999,
+   "healthMaintUsd": 148.46576920156846,
+   "healthInitUsd": 148.46576920156846,
+   "liabilitiesUsd": 4396.80909188,
    "assetsUsd": 89.81002,
-   "leverage": 49.95676293271546,
+   "leverage": 49.95674226250511,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "ETH-PERP",
      "marketIndex": null,
-     "baseUi": -3.121864771493779,
+     "baseUi": -3.1481291179297903,
      "notionalUsd": -4486.619175,
      "entryPrice": 1447.27,
-     "oraclePrice": 1437.16,
-     "pnlUsd": 0.000025960000000000002,
-     "liqPrice": 1472.34,
+     "oraclePrice": 1425.17,
+     "pnlUsd": 6.311999999999999e-05,
+     "liqPrice": 1472.33,
      "maintWeightPct": 100,
      "collateralUsd": 89.81002
     }
@@ -1161,24 +2632,49 @@
    "spot": []
   },
   {
-   "address": "Ca4Eo5rexRpBranFN9GWfVeLKJ6rTZPxtKqqfFFfbEj3",
-   "owner": "Ca4Eo5rexRpBranFN9GWfVeLKJ6rTZPxtKqqfFFfbEj3",
-   "equityUsd": 111.39053251,
-   "healthMaintUsd": 70.82482621694871,
-   "healthInitUsd": 70.82482621694871,
-   "liabilitiesUsd": 4256.50262049,
-   "assetsUsd": 111.390567,
-   "leverage": 39.21242725550195,
+   "address": "HXbkqrNqMjDsku4J5v7Wzks4Uz9NooNZQDWQ3MkLrTZD",
+   "owner": "HXbkqrNqMjDsku4J5v7Wzks4Uz9NooNZQDWQ3MkLrTZD",
+   "equityUsd": 79.87880679,
+   "healthMaintUsd": 70.9658548349288,
+   "healthInitUsd": 70.9658548349288,
+   "liabilitiesUsd": 4306.969648210001,
+   "assetsUsd": 79.878809,
+   "leverage": 54.918803012831034,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 0.09432368614666872,
+     "baseUi": 72.41413758666228,
+     "notionalUsd": 4386.848455,
+     "entryPrice": 60.54,
+     "oraclePrice": 60.58,
+     "pnlUsd": -2.21e-06,
+     "liqPrice": 59.6,
+     "maintWeightPct": 100,
+     "collateralUsd": 79.878809
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "Ca4Eo5rexRpBranFN9GWfVeLKJ6rTZPxtKqqfFFfbEj3",
+   "owner": "Ca4Eo5rexRpBranFN9GWfVeLKJ6rTZPxtKqqfFFfbEj3",
+   "equityUsd": 111.39048103,
+   "healthMaintUsd": 19.222888691426526,
+   "healthInitUsd": 19.222888691426526,
+   "liabilitiesUsd": 4256.50267197,
+   "assetsUsd": 111.390567,
+   "leverage": 39.21244537783822,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.09545579844784376,
      "notionalUsd": 4367.893153,
      "entryPrice": 46619.54,
-     "oraclePrice": 46307.49,
-     "pnlUsd": -0.000034490000000000004,
-     "liqPrice": 45556.62,
+     "oraclePrice": 45758.28,
+     "pnlUsd": -8.597e-05,
+     "liqPrice": 45556.9,
      "maintWeightPct": 100,
      "collateralUsd": 111.390567
     }
@@ -1188,22 +2684,22 @@
   {
    "address": "HtyvAeAJx8RHvc2afcZxkudgRwXBLe48D1EcHoWUfYfj",
    "owner": "HtyvAeAJx8RHvc2afcZxkudgRwXBLe48D1EcHoWUfYfj",
-   "equityUsd": 60.052204859999996,
-   "healthMaintUsd": 84.32227956104433,
-   "healthInitUsd": 84.32227956104433,
-   "liabilitiesUsd": 4133.001065140001,
+   "equityUsd": 60.05225941,
+   "healthMaintUsd": 141.18996522323943,
+   "healthInitUsd": 141.18996522323943,
+   "liabilitiesUsd": 4133.00101059,
    "assetsUsd": 60.052175,
-   "leverage": 69.82346909285489,
+   "leverage": 69.8234056669276,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": -0.0905620014617597,
+     "baseUi": -0.09176641138142916,
      "notionalUsd": -4193.05327,
      "entryPrice": 46689.41,
-     "oraclePrice": 46300.36,
-     "pnlUsd": 0.00002986,
-     "liqPrice": 47231.46,
+     "oraclePrice": 45692.68,
+     "pnlUsd": 8.441e-05,
+     "liqPrice": 47231.26,
      "maintWeightPct": 100,
      "collateralUsd": 60.052175
     }
@@ -1211,113 +2707,434 @@
    "spot": []
   },
   {
-   "address": "8GEXLnysUqYtCV9gkPVqaLX7xJeG5PWSwZe6pFrpi4vV",
-   "owner": "8GEXLnysUqYtCV9gkPVqaLX7xJeG5PWSwZe6pFrpi4vV",
-   "equityUsd": 17.225809039999998,
-   "healthMaintUsd": 14.011823091348484,
-   "healthInitUsd": 14.011823091348484,
-   "liabilitiesUsd": 4134.7229409599995,
-   "assetsUsd": 17.225806,
-   "leverage": 241.03069646010658,
+   "address": "EjsyfqjExFowEZvTL6UcHDAYRSSEX95Qre8FFRkLCYaX",
+   "owner": "EjsyfqjExFowEZvTL6UcHDAYRSSEX95Qre8FFRkLCYaX",
+   "equityUsd": 397.15995113,
+   "healthMaintUsd": 456.4227972523113,
+   "healthInitUsd": 456.4227972523113,
+   "liabilitiesUsd": 3574.24300887,
+   "assetsUsd": 397.159893,
+   "leverage": 9.999505107956024,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 2.8890356889377506,
-     "notionalUsd": 4151.94875,
-     "entryPrice": 1434.37,
-     "oraclePrice": 1437.14,
-     "pnlUsd": 0.00000304,
-     "liqPrice": 1432.29,
+     "baseUi": -65.57798811096433,
+     "notionalUsd": -3971.40296,
+     "entryPrice": 61.53,
+     "oraclePrice": 60.56,
+     "pnlUsd": 5.813e-05,
+     "liqPrice": 67.52,
      "maintWeightPct": 100,
-     "collateralUsd": 17.225806
+     "collateralUsd": 397.159893
     }
    ],
    "spot": []
   },
   {
-   "address": "6yQUWb7m9H6A42yLffjHu1mogKavEVvPHyRTPYTVhyoN",
-   "owner": "6yQUWb7m9H6A42yLffjHu1mogKavEVvPHyRTPYTVhyoN",
-   "equityUsd": 52.84479193999999,
-   "healthMaintUsd": 33.815113151328326,
-   "healthInitUsd": 33.815113151328326,
-   "liabilitiesUsd": 3899.0300080599995,
-   "assetsUsd": 52.844804999999994,
-   "leverage": 74.78267308700848,
+   "address": "HWr4mmtPCSwUhqijn2ZbDAg9CQLNva5TbrTPxddb2gCQ",
+   "owner": "HWr4mmtPCSwUhqijn2ZbDAg9CQLNva5TbrTPxddb2gCQ",
+   "equityUsd": 53.191253169999996,
+   "healthMaintUsd": 129.5936779292924,
+   "healthInitUsd": 129.5936779292924,
+   "liabilitiesUsd": 3713.58090583,
+   "assetsUsd": 53.191174,
+   "leverage": 70.81563103921134,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": 1.7039553649772279,
-     "notionalUsd": 2446.845825,
-     "entryPrice": 1438.4,
-     "oraclePrice": 1435.98,
-     "pnlUsd": -0.000007059999999999999,
-     "liqPrice": 1423.05,
+     "baseUi": -0.08243086087796475,
+     "notionalUsd": -3766.772159,
+     "entryPrice": 46735.05,
+     "oraclePrice": 45696.14,
+     "pnlUsd": 7.917e-05,
+     "liqPrice": 47268.29,
      "maintWeightPct": 100,
-     "collateralUsd": 32.719378
+     "collateralUsd": 53.191174
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "RbHVrZ5sdP6wE26XBbufHxp9i3Pwy6xVMN4CmmcS6cP",
+   "owner": "RbHVrZ5sdP6wE26XBbufHxp9i3Pwy6xVMN4CmmcS6cP",
+   "equityUsd": 1229.47713301,
+   "healthMaintUsd": 1101.6033101973112,
+   "healthInitUsd": 1101.6033101973112,
+   "liabilitiesUsd": 2370.01689799,
+   "assetsUsd": 1229.477285,
+   "leverage": 2.927662446382989,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.06629102061047988,
+     "notionalUsd": 3029.181445,
+     "entryPrice": 48576.01,
+     "oraclePrice": 45695.2,
+     "pnlUsd": -0.00018535,
+     "liqPrice": 33597.87,
+     "maintWeightPct": 100,
+     "collateralUsd": 944.275125
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 24.547854754526178,
-     "notionalUsd": 1505.028975,
-     "entryPrice": 61.48,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.000006,
-     "liqPrice": 60.83,
+     "baseUi": 9.417314828269484,
+     "notionalUsd": 570.312586,
+     "entryPrice": 57.12,
+     "oraclePrice": 60.56,
+     "pnlUsd": 3.336e-05,
+     "liqPrice": 28.74,
      "maintWeightPct": 100,
-     "collateralUsd": 20.125427
+     "collateralUsd": 285.20216
     }
    ],
    "spot": []
   },
   {
-   "address": "GPaoJQMdyJFXfeGnffjrgRaKFgcRpWocFNQVQw7zZijD",
-   "owner": "GPaoJQMdyJFXfeGnffjrgRaKFgcRpWocFNQVQw7zZijD",
-   "equityUsd": 43.73541662,
-   "healthMaintUsd": 30.659989600554574,
-   "healthInitUsd": 30.659989600554574,
-   "liabilitiesUsd": 3254.0960963800003,
-   "assetsUsd": 43.735425,
-   "leverage": 75.40414080546147,
+   "address": "CiwXyc1UexDwRYi7oYqQnSnejUKrWeX1U6utXgPNooYr",
+   "owner": "CiwXyc1UexDwRYi7oYqQnSnejUKrWeX1U6utXgPNooYr",
+   "equityUsd": 118.75391545,
+   "healthMaintUsd": 89.64609211013865,
+   "healthInitUsd": 89.64609211013865,
+   "liabilitiesUsd": 3449.83468755,
+   "assetsUsd": 118.753941,
+   "leverage": 30.050281622103775,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 53.7894554395694,
-     "notionalUsd": 3297.831513,
-     "entryPrice": 61.39,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.000008380000000000001,
-     "liqPrice": 60.74,
+     "baseUi": 32.828883041611626,
+     "notionalUsd": 1988.117157,
+     "entryPrice": 62.15,
+     "oraclePrice": 60.56,
+     "pnlUsd": -5.31e-05,
+     "liqPrice": 59.61,
      "maintWeightPct": 100,
-     "collateralUsd": 43.735425
+     "collateralUsd": 86.56377
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -26.097613044914134,
+     "notionalUsd": -1580.471446,
+     "entryPrice": 61.71,
+     "oraclePrice": 60.56,
+     "pnlUsd": 2.7550000000000002e-05,
+     "liqPrice": 62.8,
+     "maintWeightPct": 100,
+     "collateralUsd": 32.190171
     }
    ],
    "spot": []
   },
   {
-   "address": "4hLMX5KEQxJHucEvPQXPpVUS7jG11tZU6267YA81aumH",
-   "owner": "4hLMX5KEQxJHucEvPQXPpVUS7jG11tZU6267YA81aumH",
-   "equityUsd": 59.259691430000004,
-   "healthMaintUsd": 51.1163378281426,
-   "healthInitUsd": 51.1163378281426,
-   "liabilitiesUsd": 2898.2544585699998,
-   "assetsUsd": 59.259695,
-   "leverage": 49.90768731041298,
+   "address": "Ci58DorxmPxrbKQ84bCSq4UAQrbTM7JJ37npnMrjXuwR",
+   "owner": "Ci58DorxmPxrbKQ84bCSq4UAQrbTM7JJ37npnMrjXuwR",
+   "equityUsd": 17.52770748,
+   "healthMaintUsd": 23.839753221206223,
+   "healthInitUsd": 23.839753221206223,
+   "liabilitiesUsd": 3509.17140352,
+   "assetsUsd": 17.527696,
+   "leverage": 201.20709539591198,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "ETH-PERP",
      "marketIndex": null,
-     "baseUi": 48.22296021522909,
-     "notionalUsd": 2957.51415,
-     "entryPrice": 61.33,
-     "oraclePrice": 61.33,
-     "pnlUsd": -0.0000035699999999999997,
-     "liqPrice": 60.27,
+     "baseUi": -2.4755714663765267,
+     "notionalUsd": -3526.699111,
+     "entryPrice": 1430.98,
+     "oraclePrice": 1424.6,
+     "pnlUsd": 1.148e-05,
+     "liqPrice": 1434.23,
      "maintWeightPct": 100,
-     "collateralUsd": 59.259695
+     "collateralUsd": 17.527696
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "6jj2ZQeWdkTCosHThiFTje2TGXtdcH5McTXsDC1b4g2x",
+   "owner": "6jj2ZQeWdkTCosHThiFTje2TGXtdcH5McTXsDC1b4g2x",
+   "equityUsd": 234.04442004,
+   "healthMaintUsd": 211.55961643446702,
+   "healthInitUsd": 211.55961643446702,
+   "liabilitiesUsd": 3277.2083199599997,
+   "assetsUsd": 234.044438,
+   "leverage": 15.002505675631573,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.018517606156213524,
+     "notionalUsd": 846.22164,
+     "entryPrice": 46111.18,
+     "oraclePrice": 45698.22,
+     "pnlUsd": -8.599999999999999e-06,
+     "liqPrice": 43161.42,
+     "maintWeightPct": 100,
+     "collateralUsd": 56.42274
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 44.006458058124174,
+     "notionalUsd": 2665.0311,
+     "entryPrice": 60.7,
+     "oraclePrice": 60.56,
+     "pnlUsd": -9.36e-06,
+     "liqPrice": 56.82,
+     "maintWeightPct": 100,
+     "collateralUsd": 177.621698
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "4cyMr3WaEBBJFN7F6HULxb57nX6sNEZyGPBHMN6T3PMK",
+   "owner": "4cyMr3WaEBBJFN7F6HULxb57nX6sNEZyGPBHMN6T3PMK",
+   "equityUsd": 369.43032798,
+   "healthMaintUsd": 470.5175539892575,
+   "healthInitUsd": 470.5175539892575,
+   "liabilitiesUsd": 2923.53105602,
+   "assetsUsd": 369.430202,
+   "leverage": 8.91361952334967,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 0.4950789926643501,
+     "notionalUsd": 705.264779,
+     "entryPrice": 1368.91,
+     "oraclePrice": 1424.55,
+     "pnlUsd": 2.77e-05,
+     "liqPrice": 1180.42,
+     "maintWeightPct": 100,
+     "collateralUsd": 99.133145
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": -0.012743286460053117,
+     "notionalUsd": -582.36577,
+     "entryPrice": 46540.55,
+     "oraclePrice": 45699.81,
+     "pnlUsd": 9.820000000000001e-06,
+     "liqPrice": 47784.23,
+     "maintWeightPct": 100,
+     "collateralUsd": 17.138442
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 10.347129597226807,
+     "notionalUsd": 626.829111,
+     "entryPrice": 55.57,
+     "oraclePrice": 60.58,
+     "pnlUsd": 5.565e-05,
+     "liqPrice": 49.56,
+     "maintWeightPct": 100,
+     "collateralUsd": 69.574981
+    },
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.030164276919313233,
+     "notionalUsd": 1378.501724,
+     "entryPrice": 44579.18,
+     "oraclePrice": 45699.81,
+     "pnlUsd": 3.281e-05,
+     "liqPrice": 38768.89,
+     "maintWeightPct": 100,
+     "collateralUsd": 183.583634
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "9aVFzrDwSRgRmTCQb5mbyGRZK5CAa61qhqnS3gVyWdSY",
+   "owner": "9aVFzrDwSRgRmTCQb5mbyGRZK5CAa61qhqnS3gVyWdSY",
+   "equityUsd": 49.32941357,
+   "healthMaintUsd": 57.7351187708163,
+   "healthInitUsd": 57.7351187708163,
+   "liabilitiesUsd": 3193.28894343,
+   "assetsUsd": 49.3294,
+   "leverage": 65.73397335037485,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 2.2775194781387182,
+     "notionalUsd": 3242.618357,
+     "entryPrice": 1416.07,
+     "oraclePrice": 1423.75,
+     "pnlUsd": 1.357e-05,
+     "liqPrice": 1398.4,
+     "maintWeightPct": 100,
+     "collateralUsd": 49.3294
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "5tW54mXQxtM7vGc91HrDeDtWkxJeH2uM4yAviqZnMZCN",
+   "owner": "5tW54mXQxtM7vGc91HrDeDtWkxJeH2uM4yAviqZnMZCN",
+   "equityUsd": 207.54364296,
+   "healthMaintUsd": 208.07460551574871,
+   "healthInitUsd": 208.07460551574871,
+   "liabilitiesUsd": 3005.99932104,
+   "assetsUsd": 207.543642,
+   "leverage": 15.483697395729667,
+   "positions": [
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": -0.21192536609336607,
+     "notionalUsd": -301.887684,
+     "entryPrice": 1452.01,
+     "oraclePrice": 1424.5,
+     "pnlUsd": 5.35e-06,
+     "liqPrice": 1499.91,
+     "maintWeightPct": 100,
+     "collateralUsd": 10.785928
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": -17.77392972928359,
+     "notionalUsd": -1076.744663,
+     "entryPrice": 62.51,
+     "oraclePrice": 60.58,
+     "pnlUsd": 3.197e-05,
+     "liqPrice": 64.21,
+     "maintWeightPct": 100,
+     "collateralUsd": 32.235773
+    },
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 21.009981479035986,
+     "notionalUsd": 1272.784678,
+     "entryPrice": 61.84,
+     "oraclePrice": 60.58,
+     "pnlUsd": -2.752e-05,
+     "liqPrice": 57.94,
+     "maintWeightPct": 100,
+     "collateralUsd": 83.777964
+    },
+    {
+     "market": "ETH-PERP",
+     "marketIndex": null,
+     "baseUi": 0.3946128037908038,
+     "notionalUsd": 562.125939,
+     "entryPrice": 1445.41,
+     "oraclePrice": 1424.5,
+     "pnlUsd": -8.84e-06,
+     "liqPrice": 1241.77,
+     "maintWeightPct": 100,
+     "collateralUsd": 80.743977
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "9idfUnDJ4dtBberYb61DRcMWsJW1174MgqvoSiEaSm4X",
+   "owner": "9idfUnDJ4dtBberYb61DRcMWsJW1174MgqvoSiEaSm4X",
+   "equityUsd": 76.97849149999999,
+   "healthMaintUsd": 12.94040133650504,
+   "healthInitUsd": 12.94040133650504,
+   "liabilitiesUsd": 3099.6128665,
+   "assetsUsd": 76.978551,
+   "leverage": 41.26596008964401,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.06955335305834366,
+     "notionalUsd": 3176.591358,
+     "entryPrice": 46485.6,
+     "oraclePrice": 45671.29,
+     "pnlUsd": -5.95e-05,
+     "liqPrice": 45485.24,
+     "maintWeightPct": 100,
+     "collateralUsd": 76.978551
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "6cM66ubhSaxhfC1KmU4dTEVzU1utUZbimG5TUihTzSJx",
+   "owner": "6cM66ubhSaxhfC1KmU4dTEVzU1utUZbimG5TUihTzSJx",
+   "equityUsd": 121.11728627,
+   "healthMaintUsd": 52.55232986992396,
+   "healthInitUsd": 52.55232986992396,
+   "liabilitiesUsd": 3030.9818657299998,
+   "assetsUsd": 121.117351,
+   "leverage": 26.025179799464805,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 52.032009772202045,
+     "notionalUsd": 3152.099152,
+     "entryPrice": 61.77,
+     "oraclePrice": 60.58,
+     "pnlUsd": -6.473e-05,
+     "liqPrice": 59.57,
+     "maintWeightPct": 100,
+     "collateralUsd": 121.117351
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "8E4H35niPpPEx7JaSTo7ZSNaHqLwapumVo1AvvUh5PVZ",
+   "owner": "8E4H35niPpPEx7JaSTo7ZSNaHqLwapumVo1AvvUh5PVZ",
+   "equityUsd": 1833.42702311,
+   "healthMaintUsd": 923.1779263413051,
+   "healthInitUsd": 923.1779263413051,
+   "liabilitiesUsd": 1290.1918278900002,
+   "assetsUsd": 1833.428307,
+   "leverage": 1.7037050352304057,
+   "positions": [
+    {
+     "market": "BTC-PERP",
+     "marketIndex": null,
+     "baseUi": 0.06835104537999744,
+     "notionalUsd": 3123.618851,
+     "entryPrice": 77431.89,
+     "oraclePrice": 45699.65,
+     "pnlUsd": -0.0012838900000000002,
+     "liqPrice": 32193.23,
+     "maintWeightPct": 100,
+     "collateralUsd": 1833.428307
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "7zLMZ6faqVBgsDw4u5uVYk9scq6NjT4QroufjU7Sh76F",
+   "owner": "7zLMZ6faqVBgsDw4u5uVYk9scq6NjT4QroufjU7Sh76F",
+   "equityUsd": 103.04872483,
+   "healthMaintUsd": 30.096080759326323,
+   "healthInitUsd": 30.096080759326323,
+   "liabilitiesUsd": 2987.15563517,
+   "assetsUsd": 103.048794,
+   "leverage": 29.98779815177651,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 51.01030637173985,
+     "notionalUsd": 3090.20436,
+     "entryPrice": 61.89,
+     "oraclePrice": 60.58,
+     "pnlUsd": -6.917e-05,
+     "liqPrice": 59.99,
+     "maintWeightPct": 100,
+     "collateralUsd": 103.048794
     }
    ],
    "spot": []
@@ -1325,33 +3142,33 @@
   {
    "address": "8vLEfmgYpLgRyFWBEWSpognkjYSPmrS8Mccwbr5gAow2",
    "owner": "8vLEfmgYpLgRyFWBEWSpognkjYSPmrS8Mccwbr5gAow2",
-   "equityUsd": 243.40272292,
-   "healthMaintUsd": 185.6423438959386,
-   "healthInitUsd": 185.6423438959386,
-   "liabilitiesUsd": 2680.52088308,
+   "equityUsd": 243.40273492,
+   "healthMaintUsd": 199.48410973018485,
+   "healthInitUsd": 199.48410973018485,
+   "liabilitiesUsd": 2680.5208710800002,
    "assetsUsd": 243.402775,
-   "leverage": 12.012698834766184,
+   "leverage": 12.012698242528032,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": -31.446401190670365,
+     "baseUi": -31.83584638375165,
      "notionalUsd": -1927.978857,
      "entryPrice": 60.25,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.00003636,
+     "oraclePrice": 60.56,
+     "pnlUsd": -1.232e-05,
      "liqPrice": 65.08,
      "maintWeightPct": 100,
      "collateralUsd": 160.000497
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 16.244409541673463,
+     "baseUi": 16.445587004623512,
      "notionalUsd": 995.944749,
      "entryPrice": 62.22,
-     "oraclePrice": 61.31,
-     "pnlUsd": -0.000015720000000000002,
+     "oraclePrice": 60.56,
+     "pnlUsd": -2.7760000000000002e-05,
      "liqPrice": 57.18,
      "maintWeightPct": 100,
      "collateralUsd": 83.402278
@@ -1362,49 +3179,24 @@
   {
    "address": "713RdR6wyJxXa2BbFPVDaGB2jNe35STPxA92RGDxKhdG",
    "owner": "713RdR6wyJxXa2BbFPVDaGB2jNe35STPxA92RGDxKhdG",
-   "equityUsd": 22.98612902,
-   "healthMaintUsd": 19.411619563885345,
-   "healthInitUsd": 19.411619563885345,
-   "liabilitiesUsd": 2812.95905298,
-   "assetsUsd": 22.986128,
-   "leverage": 123.37637100759648,
+   "equityUsd": 22.90050003,
+   "healthMaintUsd": 9.800649816380488,
+   "healthInitUsd": 9.800649816380488,
+   "liabilitiesUsd": 2803.4202279700003,
+   "assetsUsd": 22.900509,
+   "leverage": 123.41742426136885,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 46.21814181877445,
-     "notionalUsd": 2835.945182,
-     "entryPrice": 61.27,
-     "oraclePrice": 61.36,
-     "pnlUsd": 0.00000102,
-     "liqPrice": 60.94,
+     "baseUi": 46.66976103038309,
+     "notionalUsd": 2826.320728,
+     "entryPrice": 60.68,
+     "oraclePrice": 60.56,
+     "pnlUsd": -8.97e-06,
+     "liqPrice": 60.35,
      "maintWeightPct": 100,
-     "collateralUsd": 22.986128
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "BkgggHFpmPqgUkDhuxMDCvNJ32S7uVoS9GtkjKE5kjpA",
-   "owner": "BkgggHFpmPqgUkDhuxMDCvNJ32S7uVoS9GtkjKE5kjpA",
-   "equityUsd": 28.36533392,
-   "healthMaintUsd": 27.880403386508043,
-   "healthInitUsd": 27.880403386508043,
-   "liabilitiesUsd": 2776.58606908,
-   "assetsUsd": 28.36533,
-   "leverage": 98.88659907586238,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 45.705579322144374,
-     "notionalUsd": 2804.951403,
-     "entryPrice": 61.21,
-     "oraclePrice": 61.37,
-     "pnlUsd": 0.00000392,
-     "liqPrice": 60.76,
-     "maintWeightPct": 100,
-     "collateralUsd": 28.36533
+     "collateralUsd": 22.900509
     }
    ],
    "spot": []
@@ -1412,21 +3204,21 @@
   {
    "address": "7QxHajbfHC5jihZrq7a99EdonhsZwkDWZQkrCvGEhiLc",
    "owner": "7QxHajbfHC5jihZrq7a99EdonhsZwkDWZQkrCvGEhiLc",
-   "equityUsd": 139.31794756,
-   "healthMaintUsd": 111.6311733333335,
-   "healthInitUsd": 111.6311733333335,
-   "liabilitiesUsd": 2623.55359244,
+   "equityUsd": 139.31791083,
+   "healthMaintUsd": 75.73260826287995,
+   "healthInitUsd": 75.73260826287995,
+   "liabilitiesUsd": 2623.55362917,
    "assetsUsd": 139.317972,
-   "leverage": 19.831411446900017,
+   "leverage": 19.8314166752855,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 45.01256989247312,
+     "baseUi": 45.62205317040951,
      "notionalUsd": 2762.87154,
      "entryPrice": 61.85,
-     "oraclePrice": 61.38,
-     "pnlUsd": -0.00002444,
+     "oraclePrice": 60.56,
+     "pnlUsd": -6.117e-05,
      "liqPrice": 58.9,
      "maintWeightPct": 100,
      "collateralUsd": 139.317972
@@ -1435,881 +3227,77 @@
    "spot": []
   },
   {
-   "address": "3wQuNMoZtd3ac9ohjXLSwHeHTnf9xu5xPgx2GMCujGaD",
-   "owner": "3wQuNMoZtd3ac9ohjXLSwHeHTnf9xu5xPgx2GMCujGaD",
-   "equityUsd": 233.79314429000001,
-   "healthMaintUsd": 241.33429475926508,
-   "healthInitUsd": 241.33429475926508,
-   "liabilitiesUsd": 2409.30185171,
-   "assetsUsd": 233.79312699999997,
-   "leverage": 11.30527160677334,
+   "address": "2BJ9Mow75NhLR4Mpt2HBvi8mof8ghLw6X6ZpAiC2SgYr",
+   "owner": "2BJ9Mow75NhLR4Mpt2HBvi8mof8ghLw6X6ZpAiC2SgYr",
+   "equityUsd": 603.0225147599999,
+   "healthMaintUsd": 635.4188291696929,
+   "healthInitUsd": 635.4188291696929,
+   "liabilitiesUsd": 2042.59072724,
+   "assetsUsd": 603.022486,
+   "leverage": 4.387254500858797,
    "positions": [
     {
-     "market": "TOKEN-PERP",
+     "market": "SOL-PERP",
      "marketIndex": null,
-     "baseUi": 32.15542918636883,
+     "baseUi": -43.67139719379333,
+     "notionalUsd": -2645.613242,
+     "entryPrice": 61.32,
+     "oraclePrice": 60.58,
+     "pnlUsd": 2.8760000000000002e-05,
+     "liqPrice": 75.13,
+     "maintWeightPct": 100,
+     "collateralUsd": 603.022486
+    }
+   ],
+   "spot": []
+  },
+  {
+   "address": "3wQuNMoZtd3ac9ohjXLSwHeHTnf9xu5xPgx2GMCujGaD",
+   "owner": "3wQuNMoZtd3ac9ohjXLSwHeHTnf9xu5xPgx2GMCujGaD",
+   "equityUsd": 233.79311036999997,
+   "healthMaintUsd": 210.30892791150484,
+   "healthInitUsd": 210.30892791150484,
+   "liabilitiesUsd": 2409.30188563,
+   "assetsUsd": 233.79312699999997,
+   "leverage": 11.305273247004795,
+   "positions": [
+    {
+     "market": "SOL-PERP",
+     "marketIndex": null,
+     "baseUi": 32.56965271676301,
      "notionalUsd": 1972.092472,
      "entryPrice": 61.4,
-     "oraclePrice": 61.33,
-     "pnlUsd": -0.00000469,
+     "oraclePrice": 60.55,
+     "pnlUsd": -2.9670000000000002e-05,
      "liqPrice": 59.14,
      "maintWeightPct": 100,
      "collateralUsd": 77.998635
     },
     {
-     "market": "TOKEN-PERP",
+     "market": "BTC-PERP",
      "marketIndex": null,
-     "baseUi": 0.014495137428939531,
+     "baseUi": 0.014684166304670138,
      "notionalUsd": 671.002524,
      "entryPrice": 44759.2,
-     "oraclePrice": 46291.56,
-     "pnlUsd": 0.00002198,
-     "liqPrice": 34500.44,
+     "oraclePrice": 45695.65,
+     "pnlUsd": 1.3039999999999999e-05,
+     "liqPrice": 34500.89,
      "maintWeightPct": 100,
      "collateralUsd": 155.794492
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "4Pz3xn96MqBtRKi5AzACMK1SdNWETPGu8YZvarrxQYcY",
-   "owner": "4Pz3xn96MqBtRKi5AzACMK1SdNWETPGu8YZvarrxQYcY",
-   "equityUsd": 421.08608234,
-   "healthMaintUsd": 412.23109057650305,
-   "healthInitUsd": 412.23109057650305,
-   "liabilitiesUsd": 2106.24878566,
-   "assetsUsd": 421.086087,
-   "leverage": 6.001943483753849,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -41.181927130519796,
-     "notionalUsd": -2527.334868,
-     "entryPrice": 61.33,
-     "oraclePrice": 61.37,
-     "pnlUsd": -0.00000466,
-     "liqPrice": 71.38,
-     "maintWeightPct": 100,
-     "collateralUsd": 421.086087
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "Ap6mb9TeUMCkkULSdU6zh9FcACKWj8DyYp6oRwaLDagv",
-   "owner": "Ap6mb9TeUMCkkULSdU6zh9FcACKWj8DyYp6oRwaLDagv",
-   "equityUsd": 121.66685625,
-   "healthMaintUsd": 120.52497669052353,
-   "healthInitUsd": 120.52497669052353,
-   "liabilitiesUsd": 2311.15866375,
-   "assetsUsd": 121.666854,
-   "leverage": 19.99579503394952,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -0.05260228115243799,
-     "notionalUsd": -2432.82552,
-     "entryPrice": 46347.95,
-     "oraclePrice": 46249.43,
-     "pnlUsd": 0.00000225,
-     "liqPrice": 48540.68,
-     "maintWeightPct": 100,
-     "collateralUsd": 121.666854
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "6jj2ZQeWdkTCosHThiFTje2TGXtdcH5McTXsDC1b4g2x",
-   "owner": "6jj2ZQeWdkTCosHThiFTje2TGXtdcH5McTXsDC1b4g2x",
-   "equityUsd": 156.20146788,
-   "healthMaintUsd": 180.09708969499277,
-   "healthInitUsd": 180.09708969499277,
-   "liabilitiesUsd": 2106.45274712,
-   "assetsUsd": 156.201438,
-   "leverage": 14.48548624868403,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 36.90514133094112,
-     "notionalUsd": 2262.654215,
-     "entryPrice": 60.44,
-     "oraclePrice": 61.31,
-     "pnlUsd": 0.00002988,
-     "liqPrice": 56.43,
-     "maintWeightPct": 100,
-     "collateralUsd": 156.201438
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "3T2M9w4Y2eg9r6wufEdjTcRSB47fwuXmKqz1WnK17kCz",
-   "owner": "3T2M9w4Y2eg9r6wufEdjTcRSB47fwuXmKqz1WnK17kCz",
-   "equityUsd": 1443.31788897,
-   "healthMaintUsd": 1205.5339986623312,
-   "healthInitUsd": 1205.5339986623312,
-   "liabilitiesUsd": 769.6113280299999,
-   "assetsUsd": 1443.3184660000002,
-   "leverage": 1.5332237159335844,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -2.4310035050537984,
-     "notionalUsd": -149.117755,
-     "entryPrice": 72.79,
-     "oraclePrice": 61.34,
-     "pnlUsd": 0.000023179999999999998,
-     "liqPrice": 100.71,
-     "maintWeightPct": 100,
-     "collateralUsd": 57.71481
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.0025902788378430563,
-     "notionalUsd": 119.935557,
-     "entryPrice": 46655.63,
-     "oraclePrice": 46302.18,
-     "pnlUsd": -0.0000010700000000000001,
-     "liqPrice": 34054.34,
-     "maintWeightPct": 100,
-     "collateralUsd": 32.733503
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 31.6901843006195,
-     "notionalUsd": 1943.875905,
-     "entryPrice": 88.08,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.00059914,
-     "liqPrice": 27.32,
-     "maintWeightPct": 100,
-     "collateralUsd": 1352.870153
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "G7adtuNBczDDY95fZ5pq7rmqhd8i1pPZSM1F7kQB9Qge",
-   "owner": "G7adtuNBczDDY95fZ5pq7rmqhd8i1pPZSM1F7kQB9Qge",
-   "equityUsd": 257.15654996,
-   "healthMaintUsd": 233.00402663628972,
-   "healthInitUsd": 233.00402663628972,
-   "liabilitiesUsd": 1905.0926170399998,
-   "assetsUsd": 257.156573,
-   "leverage": 8.408299019940701,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 35.25023095859145,
-     "notionalUsd": 2162.249167,
-     "entryPrice": 61.92,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.00002304,
-     "liqPrice": 54.73,
-     "maintWeightPct": 100,
-     "collateralUsd": 257.156573
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "CvFpDfiKLTEpLYhvCGJ9QUxa9hkzmMKH8b3HuT1qzCkd",
-   "owner": "CvFpDfiKLTEpLYhvCGJ9QUxa9hkzmMKH8b3HuT1qzCkd",
-   "equityUsd": 997.96097622,
-   "healthMaintUsd": 988.3653776342894,
-   "healthInitUsd": 988.3653776342894,
-   "liabilitiesUsd": 997.95849178,
-   "assetsUsd": 997.960986,
-   "leverage": 1.9999975104838172,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 16.255715384615385,
-     "notionalUsd": 997.450696,
-     "entryPrice": 61.79,
-     "oraclePrice": 61.36,
-     "pnlUsd": -0.00000808,
-     "liqPrice": 31.06,
-     "maintWeightPct": 100,
-     "collateralUsd": 498.72458
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -16.272307235984353,
-     "notionalUsd": -998.468772,
-     "entryPrice": 61.33,
-     "oraclePrice": 61.36,
-     "pnlUsd": -0.0000017,
-     "liqPrice": 91.83,
-     "maintWeightPct": 100,
-     "collateralUsd": 499.236406
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "HZ7MBpeX39tNSpXr6f6gzC7841FYCYkPmWYeJijRa6KL",
-   "owner": "HZ7MBpeX39tNSpXr6f6gzC7841FYCYkPmWYeJijRa6KL",
-   "equityUsd": 73.63178817000001,
-   "healthMaintUsd": 110.09114024771836,
-   "healthInitUsd": 110.09114024771836,
-   "liabilitiesUsd": 1913.1894958300002,
-   "assetsUsd": 73.631746,
-   "leverage": 26.98320023700709,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 32.37974713168188,
-     "notionalUsd": 1986.821284,
-     "entryPrice": 60.02,
-     "oraclePrice": 61.36,
-     "pnlUsd": 0.000042170000000000005,
-     "liqPrice": 57.96,
-     "maintWeightPct": 100,
-     "collateralUsd": 73.631746
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "66LPw1egKzyq27mbveTHqv8mfUxzVNYYxirzTB3QQs2i",
-   "owner": "66LPw1egKzyq27mbveTHqv8mfUxzVNYYxirzTB3QQs2i",
-   "equityUsd": 63.5792865,
-   "healthMaintUsd": 54.44803446520354,
-   "healthInitUsd": 54.44803446520354,
-   "liabilitiesUsd": 1821.0600984999999,
-   "assetsUsd": 63.579293,
-   "leverage": 29.64234877030273,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.01078355373510922,
-     "notionalUsd": 499.265382,
-     "entryPrice": 46395.45,
-     "oraclePrice": 46298.78,
-     "pnlUsd": -0.0000016699999999999999,
-     "liqPrice": 45166.15,
-     "maintWeightPct": 100,
-     "collateralUsd": 14.60655
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 22.585164704923375,
-     "notionalUsd": 1385.374003,
-     "entryPrice": 61.48,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.00000483,
-     "liqPrice": 59.47,
-     "maintWeightPct": 100,
-     "collateralUsd": 48.972743
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "3L2pUPH53eYS7ibC2gavuiFJx6Qw44kehivHQE4HpMyQ",
-   "owner": "3L2pUPH53eYS7ibC2gavuiFJx6Qw44kehivHQE4HpMyQ",
-   "equityUsd": 97.61621599999998,
-   "healthMaintUsd": 116.74227075686451,
-   "healthInitUsd": 116.74227075686451,
-   "liabilitiesUsd": 1781.621071,
-   "assetsUsd": 97.61618999999999,
-   "leverage": 19.251281846450595,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 11.138927123064386,
-     "notionalUsd": 683.373179,
-     "entryPrice": 58.76,
-     "oraclePrice": 61.35,
-     "pnlUsd": 0.00002916,
-     "liqPrice": 53.04,
-     "maintWeightPct": 100,
-     "collateralUsd": 68.523277
-    },
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.8322818025541985,
-     "notionalUsd": 1195.864108,
-     "entryPrice": 1438.92,
-     "oraclePrice": 1436.85,
-     "pnlUsd": -0.0000031600000000000002,
-     "liqPrice": 1407.8,
-     "maintWeightPct": 100,
-     "collateralUsd": 29.092913
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "reGsJpM6Znq3j4XdXuuzqpXeGXyyvghp71ABF7c5UN5",
-   "owner": "reGsJpM6Znq3j4XdXuuzqpXeGXyyvghp71ABF7c5UN5",
-   "equityUsd": 60.64809734,
-   "healthMaintUsd": 54.244579297949116,
-   "healthInitUsd": 54.244579297949116,
-   "liabilitiesUsd": 1740.14140266,
-   "assetsUsd": 60.648101,
-   "leverage": 29.692431897814917,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -0.03889531940224233,
-     "notionalUsd": -1800.7895,
-     "entryPrice": 46259.95,
-     "oraclePrice": 46298.36,
-     "pnlUsd": -0.00000366,
-     "liqPrice": 47692.99,
-     "maintWeightPct": 100,
-     "collateralUsd": 60.648101
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "3LMn1X7VjwRUv9znAvVTjNH269f18FdRYd5WkrPD5ib2",
-   "owner": "3LMn1X7VjwRUv9znAvVTjNH269f18FdRYd5WkrPD5ib2",
-   "equityUsd": 35.79647932,
-   "healthMaintUsd": 37.29731378299124,
-   "healthInitUsd": 37.29731378299124,
-   "liabilitiesUsd": 1752.7262706800002,
-   "assetsUsd": 35.796475,
-   "leverage": 49.96364960955048,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 29.13852639296188,
-     "notionalUsd": 1788.52275,
-     "entryPrice": 61.16,
-     "oraclePrice": 61.38,
-     "pnlUsd": 0.00000432,
-     "liqPrice": 60.1,
-     "maintWeightPct": 100,
-     "collateralUsd": 35.796475
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "H7LHnRUnUr7QxtQsMWA9r65ZbabEC19cwpyTQg2eJoJp",
-   "owner": "H7LHnRUnUr7QxtQsMWA9r65ZbabEC19cwpyTQg2eJoJp",
-   "equityUsd": 24.40257214,
-   "healthMaintUsd": 38.27780593024773,
-   "healthInitUsd": 38.27780593024773,
-   "liabilitiesUsd": 1754.93543686,
-   "assetsUsd": 24.402556,
-   "leverage": 72.9160024112114,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -28.998337825945242,
-     "notionalUsd": -1779.338009,
-     "entryPrice": 62,
-     "oraclePrice": 61.36,
-     "pnlUsd": 0.00001614,
-     "liqPrice": 62.68,
-     "maintWeightPct": 100,
-     "collateralUsd": 24.402556
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "BULFYqQKZXRS2ncztm3Fhc6qn8qkJZsFucfJmSmUC7TY",
-   "owner": "BULFYqQKZXRS2ncztm3Fhc6qn8qkJZsFucfJmSmUC7TY",
-   "equityUsd": 26.139225200000002,
-   "healthMaintUsd": 21.641738572359788,
-   "healthInitUsd": 21.641738572359788,
-   "liabilitiesUsd": 1721.1464048,
-   "assetsUsd": 26.139227,
-   "leverage": 66.84534895854526,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 28.475971805736638,
-     "notionalUsd": 1747.28563,
-     "entryPrice": 61.35,
-     "oraclePrice": 61.36,
-     "pnlUsd": -0.0000018000000000000001,
-     "liqPrice": 60.6,
-     "maintWeightPct": 100,
-     "collateralUsd": 26.139227
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "4TZyuXdx5rMWT9VRBaVi9PTfcditwGpux951yQEpFc8H",
-   "owner": "4TZyuXdx5rMWT9VRBaVi9PTfcditwGpux951yQEpFc8H",
-   "equityUsd": 65.47314237,
-   "healthMaintUsd": 61.389378349951116,
-   "healthInitUsd": 61.389378349951116,
-   "liabilitiesUsd": 1663.00394163,
-   "assetsUsd": 65.473144,
-   "leverage": 26.399788087641774,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -28.16026529814272,
-     "notionalUsd": -1728.477084,
-     "entryPrice": 61.4,
-     "oraclePrice": 61.38,
-     "pnlUsd": -0.0000016299999999999999,
-     "liqPrice": 63.56,
-     "maintWeightPct": 100,
-     "collateralUsd": 65.473144
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "BLvj5YVaskwweWhQ9pUeuGeSptN6YkJYfEobDHREaaz",
-   "owner": "BLvj5YVaskwweWhQ9pUeuGeSptN6YkJYfEobDHREaaz",
-   "equityUsd": 10.61004953,
-   "healthMaintUsd": 8.690760539675955,
-   "healthInitUsd": 8.690760539675955,
-   "liabilitiesUsd": 1629.81847347,
-   "assetsUsd": 10.610049,
-   "leverage": 154.6108261193009,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -0.035426221016125733,
-     "notionalUsd": -1640.428523,
-     "entryPrice": 46376.1,
-     "oraclePrice": 46305.49,
-     "pnlUsd": 5.3e-7,
-     "liqPrice": 46550.81,
-     "maintWeightPct": 100,
-     "collateralUsd": 10.610049
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "Dg3o2R8NVbDE5g78SbDbCz1Ykzrm6p1Q2XP6k1HWMWkq",
-   "owner": "Dg3o2R8NVbDE5g78SbDbCz1Ykzrm6p1Q2XP6k1HWMWkq",
-   "equityUsd": 98.76202534,
-   "healthMaintUsd": 123.29209890603943,
-   "healthInitUsd": 123.29209890603943,
-   "liabilitiesUsd": 1457.55573166,
-   "assetsUsd": 98.761996,
-   "leverage": 15.758260846131815,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.03364692720992045,
-     "notionalUsd": 1556.317757,
-     "entryPrice": 45345.14,
-     "oraclePrice": 46254.38,
-     "pnlUsd": 0.00002934,
-     "liqPrice": 42590.09,
-     "maintWeightPct": 100,
-     "collateralUsd": 98.761996
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "7iSXvck8KZn9BSSTZMWUHeECTQxU9i2WJUh4cZisV3Y9",
-   "owner": "7iSXvck8KZn9BSSTZMWUHeECTQxU9i2WJUh4cZisV3Y9",
-   "equityUsd": 11.16380189,
-   "healthMaintUsd": 13.736583969720057,
-   "healthInitUsd": 13.736583969720057,
-   "liabilitiesUsd": 1494.78911011,
-   "assetsUsd": 11.163797,
-   "leverage": 134.89606200813725,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 1.0477943531441771,
-     "notionalUsd": 1505.952912,
-     "entryPrice": 1430.89,
-     "oraclePrice": 1437.26,
-     "pnlUsd": 0.00000489,
-     "liqPrice": 1424.15,
-     "maintWeightPct": 100,
-     "collateralUsd": 11.163797
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "CTZrMBUkCSArqbqczW1paS4MiTEUJsQku6TN5ziPGLsL",
-   "owner": "CTZrMBUkCSArqbqczW1paS4MiTEUJsQku6TN5ziPGLsL",
-   "equityUsd": 148.5485601,
-   "healthMaintUsd": 141.71553738423583,
-   "healthInitUsd": 141.71553738423583,
-   "liabilitiesUsd": 1336.8136199,
-   "assetsUsd": 148.548565,
-   "leverage": 9.999169153844932,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.03209203479786408,
-     "notionalUsd": 1485.36218,
-     "entryPrice": 46381.82,
-     "oraclePrice": 46284.45,
-     "pnlUsd": -0.0000049000000000000005,
-     "liqPrice": 41868.54,
-     "maintWeightPct": 100,
-     "collateralUsd": 148.548565
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "4B5kZY23qpafC8UhTHYedTJcS9t1XXbvyUBNBqTJzoxQ",
-   "owner": "4B5kZY23qpafC8UhTHYedTJcS9t1XXbvyUBNBqTJzoxQ",
-   "equityUsd": 19.017314589999998,
-   "healthMaintUsd": 17.556851892473027,
-   "healthInitUsd": 17.556851892473027,
-   "liabilitiesUsd": 1380.5145934099999,
-   "assetsUsd": 19.017314,
-   "leverage": 73.59250967725617,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -22.80110635386119,
-     "notionalUsd": -1399.531908,
-     "entryPrice": 61.48,
-     "oraclePrice": 61.38,
-     "pnlUsd": 5.9e-7,
-     "liqPrice": 62.15,
-     "maintWeightPct": 100,
-     "collateralUsd": 19.017314
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "4jgE18im41gWaGfXSMY7WWqPwettbqo1NFEaUZfaSU5Z",
-   "owner": "4jgE18im41gWaGfXSMY7WWqPwettbqo1NFEaUZfaSU5Z",
-   "equityUsd": 19.288026019999997,
-   "healthMaintUsd": 31.970694073325802,
-   "healthInitUsd": 31.970694073325802,
-   "liabilitiesUsd": 1162.66468198,
-   "assetsUsd": 19.288012,
-   "leverage": 61.27909132714869,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -19.259454261039597,
-     "notionalUsd": -1181.952708,
-     "entryPrice": 62.18,
-     "oraclePrice": 61.37,
-     "pnlUsd": 0.00001402,
-     "liqPrice": 63.03,
-     "maintWeightPct": 100,
-     "collateralUsd": 19.288012
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "89iL57vJ5idA9vyjM65rtdgzzu3HB7G69rndxfdVSyMe",
-   "owner": "89iL57vJ5idA9vyjM65rtdgzzu3HB7G69rndxfdVSyMe",
-   "equityUsd": 59.103876910000004,
-   "healthMaintUsd": 53.3700921584611,
-   "healthInitUsd": 53.3700921584611,
-   "liabilitiesUsd": 1122.74502309,
-   "assetsUsd": 59.103881,
-   "leverage": 19.996131587097945,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 19.267181284642973,
-     "notionalUsd": 1181.8489,
-     "entryPrice": 61.48,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.00000409,
-     "liqPrice": 58.57,
-     "maintWeightPct": 100,
-     "collateralUsd": 59.103881
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "FCMTg5vQ9yRLZLYFq3TXAQGBZjx7Ex4a3j2fLmGhCHmy",
-   "owner": "FCMTg5vQ9yRLZLYFq3TXAQGBZjx7Ex4a3j2fLmGhCHmy",
-   "equityUsd": 21.111282640000002,
-   "healthMaintUsd": 11.146593269913733,
-   "healthInitUsd": 11.146593269913733,
-   "liabilitiesUsd": 1138.7011933600002,
-   "assetsUsd": 21.111291,
-   "leverage": 54.93803933080211,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 18.89253096595537,
-     "notionalUsd": 1159.812476,
-     "entryPrice": 61.76,
-     "oraclePrice": 61.39,
-     "pnlUsd": -0.00000836,
-     "liqPrice": 60.8,
-     "maintWeightPct": 100,
-     "collateralUsd": 21.111291
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "DfR4N23Z8oVYLeJmtXVV3bVA6kEH9FdozwY7eJ5CxbYV",
-   "owner": "DfR4N23Z8oVYLeJmtXVV3bVA6kEH9FdozwY7eJ5CxbYV",
-   "equityUsd": 111.97397942,
-   "healthMaintUsd": 190.65919251343868,
-   "healthInitUsd": 190.65919251343868,
-   "liabilitiesUsd": 1007.00956058,
-   "assetsUsd": 111.973882,
-   "leverage": 9.993246161260702,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 18.227456263235055,
-     "notionalUsd": 1118.98354,
-     "entryPrice": 56.38,
-     "oraclePrice": 61.39,
-     "pnlUsd": 0.00009742,
-     "liqPrice": 50.93,
-     "maintWeightPct": 100,
-     "collateralUsd": 111.973882
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "GMZt48SKMjLVekePuer1kaoJPy3sJyY1sXaokWPoptX3",
-   "owner": "GMZt48SKMjLVekePuer1kaoJPy3sJyY1sXaokWPoptX3",
-   "equityUsd": 430.36071354,
-   "healthMaintUsd": 427.4184695600848,
-   "healthInitUsd": 427.4184695600848,
-   "liabilitiesUsd": 645.73020346,
-   "assetsUsd": 430.360715,
-   "leverage": 2.500439475872331,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 17.545914185553563,
-     "notionalUsd": 1076.090917,
-     "entryPrice": 61.34,
-     "oraclePrice": 61.33,
-     "pnlUsd": -0.00000146,
-     "liqPrice": 36.97,
-     "maintWeightPct": 100,
-     "collateralUsd": 430.360715
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "3nAoGNM1YNwQMDLHtvyobm1HNEhH4qPvA24nVhnMzkzL",
-   "owner": "3nAoGNM1YNwQMDLHtvyobm1HNEhH4qPvA24nVhnMzkzL",
-   "equityUsd": 10.79973998,
-   "healthMaintUsd": 13.580316660559626,
-   "healthInitUsd": 13.580316660559626,
-   "liabilitiesUsd": 844.76945902,
-   "assetsUsd": 10.799736,
-   "leverage": 79.22127760338911,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -0.018498769493488228,
-     "notionalUsd": -855.569199,
-     "entryPrice": 46522.54,
-     "oraclePrice": 46250.06,
-     "pnlUsd": 0.00000398,
-     "liqPrice": 46984.18,
-     "maintWeightPct": 100,
-     "collateralUsd": 10.799736
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "7XHgkAZUxSZiSxoG1y69o6BU64hfVfeat9CtG79vXnyY",
-   "owner": "7XHgkAZUxSZiSxoG1y69o6BU64hfVfeat9CtG79vXnyY",
-   "equityUsd": 498.0335282,
-   "healthMaintUsd": 497.0520115269364,
-   "healthInitUsd": 497.0520115269364,
-   "liabilitiesUsd": 248.98734280000008,
-   "assetsUsd": 498.033526,
-   "leverage": 1.4999409250615994,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.016132987192882507,
-     "notionalUsd": 747.020871,
-     "entryPrice": 46112.55,
-     "oraclePrice": 46303.94,
-     "pnlUsd": 0.0000022,
-     "liqPrice": 15494.27,
-     "maintWeightPct": 100,
-     "collateralUsd": 498.033526
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "38D3enCVyxb6wRnuWpEQCwtQ9ETFMQ3ngSpcFoDMMhqU",
-   "owner": "38D3enCVyxb6wRnuWpEQCwtQ9ETFMQ3ngSpcFoDMMhqU",
-   "equityUsd": 56.685739260000005,
-   "healthMaintUsd": 54.80460558995272,
-   "healthInitUsd": 54.80460558995272,
-   "liabilitiesUsd": 680.17179774,
-   "assetsUsd": 56.68574,
-   "leverage": 12.998993161582698,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -12.018553857445767,
-     "notionalUsd": -736.857537,
-     "entryPrice": 61.32,
-     "oraclePrice": 61.31,
-     "pnlUsd": -7.4e-7,
-     "liqPrice": 65.87,
-     "maintWeightPct": 100,
-     "collateralUsd": 56.68574
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "Cwf2ok1qpX6AV1QDNEAqZEJKRKqfEkozHnJp86tJmhqV",
-   "owner": "Cwf2ok1qpX6AV1QDNEAqZEJKRKqfEkozHnJp86tJmhqV",
-   "equityUsd": 213.93516405999998,
-   "healthMaintUsd": 213.42989485742214,
-   "healthInitUsd": 213.42989485742214,
-   "liabilitiesUsd": 395.85034093999997,
-   "assetsUsd": 213.935163,
-   "leverage": 2.85032854546988,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 9.936214844386507,
-     "notionalUsd": 609.785505,
-     "entryPrice": 61.19,
-     "oraclePrice": 61.37,
-     "pnlUsd": 0.00000106,
-     "liqPrice": 39.89,
-     "maintWeightPct": 100,
-     "collateralUsd": 213.935163
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "8mF4ee2bhUD4Mu9A5fpTHxaNxrcxf5fR5LvxUbvsgvqq",
-   "owner": "8mF4ee2bhUD4Mu9A5fpTHxaNxrcxf5fR5LvxUbvsgvqq",
-   "equityUsd": 11.8846817,
-   "healthMaintUsd": 8.707901287903542,
-   "healthInitUsd": 8.707901287903542,
-   "liabilitiesUsd": 581.6071683,
-   "assetsUsd": 11.884684,
-   "leverage": 49.93754691806345,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 9.67544587544832,
-     "notionalUsd": 593.49185,
-     "entryPrice": 61.5,
-     "oraclePrice": 61.34,
-     "pnlUsd": -0.0000023,
-     "liqPrice": 60.44,
-     "maintWeightPct": 100,
-     "collateralUsd": 11.884684
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "DkKBgPscvXVPYwRfqYRRHNBh7qc3agfvZRdWnG1twUJn",
-   "owner": "DkKBgPscvXVPYwRfqYRRHNBh7qc3agfvZRdWnG1twUJn",
-   "equityUsd": 446.9685594,
-   "healthMaintUsd": 466.1839417383513,
-   "healthInitUsd": 466.1839417383513,
-   "liabilitiesUsd": 89.38327460000005,
-   "assetsUsd": 446.968549,
-   "leverage": 1.1999766487378576,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": -8.738218214402085,
-     "notionalUsd": -536.351834,
-     "entryPrice": 62.67,
-     "oraclePrice": 61.38,
-     "pnlUsd": 0.0000104,
-     "liqPrice": 114.73,
-     "maintWeightPct": 100,
-     "collateralUsd": 446.968549
-    }
-   ],
-   "spot": []
-  },
-  {
-   "address": "BLRRmsaUFPHKcWZaN6THkAUZQNT8Gwb6k1mWUzcek56f",
-   "owner": "BLRRmsaUFPHKcWZaN6THkAUZQNT8Gwb6k1mWUzcek56f",
-   "equityUsd": 17.32356827,
-   "healthMaintUsd": 22.501068078858875,
-   "healthInitUsd": 22.501068078858875,
-   "liabilitiesUsd": 514.82646773,
-   "assetsUsd": 17.323562,
-   "leverage": 30.718269337244344,
-   "positions": [
-    {
-     "market": "TOKEN-PERP",
-     "marketIndex": null,
-     "baseUi": 0.011490513412039872,
-     "notionalUsd": 532.150036,
-     "entryPrice": 45718.68,
-     "oraclePrice": 46312.12,
-     "pnlUsd": 0.000006269999999999999,
-     "liqPrice": 44353.89,
-     "maintWeightPct": 100,
-     "collateralUsd": 17.323562
     }
    ],
    "spot": []
   }
  ],
  "markets": {
-  "TOKEN-PERP": {
-   "oraclePrice": 46312.12
+  "SOL-PERP": {
+   "oraclePrice": 60.55
+  },
+  "BTC-PERP": {
+   "oraclePrice": 45695.65
+  },
+  "ETH-PERP": {
+   "oraclePrice": 1424.5
   }
  }
 }

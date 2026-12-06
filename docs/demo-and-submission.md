@@ -23,6 +23,9 @@ Record with OBS/Loom at 1440p. Warm the app once before recording (open both tab
 ## Submission copy
 
 Title: **PerpLens — liquidation X-ray + cascade simulator for Solana perps**
+Live demo: https://rahaman786mys.github.io/perplens/
+Repo: https://github.com/rahaman786mys/perplens
+Video: docs/demo.mp4 in the repo
 
 One-liner: Live fragility ranking, stress testing and liquidation-wall simulation for Solana perp accounts.
 

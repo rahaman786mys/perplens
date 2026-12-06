@@ -78,19 +78,20 @@ const num = (s, fallback = 0) => {
 
 console.log("discovering active traders via", rpc.replace(/api-key=[^&]+/, "api-key=***"));
 const connection = new Connection(rpc, { commitment: "confirmed" });
-let sigs = [];
+const SKIP = Number(process.env.SKIP_SIGS || 0);
+let allSigs = [];
 let before;
-while (sigs.length < TX_SCAN) {
+while (allSigs.length < SKIP + TX_SCAN) {
   const page = await connection.getSignaturesForAddress(PERPS_PROGRAM, {
-    limit: Math.min(1000, TX_SCAN - sigs.length),
+    limit: Math.min(1000, SKIP + TX_SCAN - allSigs.length),
     before,
   });
   if (!page.length) break;
-  sigs = sigs.concat(page);
+  allSigs = allSigs.concat(page);
   before = page[page.length - 1].signature;
   if (page.length < 1000) break;
 }
-sigs = sigs.slice(0, TX_SCAN);
+const sigs = allSigs.slice(SKIP, SKIP + TX_SCAN);
 console.log("program signatures:", sigs.length);
 
 const signers = new Map();
